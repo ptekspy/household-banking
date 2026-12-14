@@ -1,0 +1,5583 @@
+{
+  "project": "household-banking",
+  "priority": 3,
+  "revision": 2,
+  "semantics": {
+    "prerequisites": "hard start prerequisites",
+    "integrationPrerequisites": "additional completion prerequisites",
+    "dependants": "reverse edges for either prerequisite type",
+    "related": "coordination only"
+  },
+  "epics": [
+    {
+      "id": "E1",
+      "title": "Product scope and financial trust",
+      "path": "Plan/E1-Product-scope-and-financial-trust/E1.md",
+      "phase": "Architecture and feasibility",
+      "tasks": [
+        "E1-T1",
+        "E1-T2",
+        "E1-T3"
+      ]
+    },
+    {
+      "id": "E2",
+      "title": "Money and accounting contracts",
+      "path": "Plan/E2-Money-and-accounting-contracts/E2.md",
+      "phase": "Local implementation and qualification",
+      "tasks": [
+        "E2-T1",
+        "E2-T2",
+        "E2-T3",
+        "E2-T4"
+      ]
+    },
+    {
+      "id": "E3",
+      "title": "Double-entry ledger engine",
+      "path": "Plan/E3-Double-entry-ledger-engine/E3.md",
+      "phase": "Local implementation and qualification",
+      "tasks": [
+        "E3-T1",
+        "E3-T2",
+        "E3-T3",
+        "E3-T4"
+      ]
+    },
+    {
+      "id": "E4",
+      "title": "Ledger queries and audit",
+      "path": "Plan/E4-Ledger-queries-and-audit/E4.md",
+      "phase": "Local implementation and qualification",
+      "tasks": [
+        "E4-T1",
+        "E4-T2",
+        "E4-T3",
+        "E4-T4",
+        "E4-T5"
+      ]
+    },
+    {
+      "id": "E5",
+      "title": "Identity and household membership",
+      "path": "Plan/E5-Identity-and-household-membership/E5.md",
+      "phase": "Local implementation and qualification",
+      "tasks": [
+        "E5-T1",
+        "E5-T2",
+        "E5-T3",
+        "E5-T4"
+      ]
+    },
+    {
+      "id": "E6",
+      "title": "Account and wallet lifecycle",
+      "path": "Plan/E6-Account-and-wallet-lifecycle/E6.md",
+      "phase": "Local implementation and qualification",
+      "tasks": [
+        "E6-T1",
+        "E6-T2",
+        "E6-T3",
+        "E6-T4",
+        "E6-T5"
+      ]
+    },
+    {
+      "id": "E7",
+      "title": "Earmarks and committed balances",
+      "path": "Plan/E7-Earmarks-and-committed-balances/E7.md",
+      "phase": "Local implementation and qualification",
+      "tasks": [
+        "E7-T1",
+        "E7-T2",
+        "E7-T3",
+        "E7-T4"
+      ]
+    },
+    {
+      "id": "E8",
+      "title": "Bills and obligations",
+      "path": "Plan/E8-Bills-and-obligations/E8.md",
+      "phase": "Local implementation and qualification",
+      "tasks": [
+        "E8-T1",
+        "E8-T2",
+        "E8-T3",
+        "E8-T4"
+      ]
+    },
+    {
+      "id": "E9",
+      "title": "Payment intent and authorization",
+      "path": "Plan/E9-Payment-intent-and-authorization/E9.md",
+      "phase": "Local implementation and qualification",
+      "tasks": [
+        "E9-T1",
+        "E9-T2",
+        "E9-T3",
+        "E9-T4",
+        "E9-T5"
+      ]
+    },
+    {
+      "id": "E10",
+      "title": "Rail adapters and incoming events",
+      "path": "Plan/E10-Rail-adapters-and-incoming-events/E10.md",
+      "phase": "Local implementation and qualification",
+      "tasks": [
+        "E10-T1",
+        "E10-T2",
+        "E10-T3",
+        "E10-T4"
+      ]
+    },
+    {
+      "id": "E11",
+      "title": "Reconciliation and suspense",
+      "path": "Plan/E11-Reconciliation-and-suspense/E11.md",
+      "phase": "Local implementation and qualification",
+      "tasks": [
+        "E11-T1",
+        "E11-T2",
+        "E11-T3",
+        "E11-T4"
+      ]
+    },
+    {
+      "id": "E12",
+      "title": "Returns disputes and complaints",
+      "path": "Plan/E12-Returns-disputes-and-complaints/E12.md",
+      "phase": "Local implementation and qualification",
+      "tasks": [
+        "E12-T1",
+        "E12-T2",
+        "E12-T3",
+        "E12-T4"
+      ]
+    },
+    {
+      "id": "E13",
+      "title": "Deterministic fraud and risk controls",
+      "path": "Plan/E13-Deterministic-fraud-and-risk-controls/E13.md",
+      "phase": "Local implementation and qualification",
+      "tasks": [
+        "E13-T1",
+        "E13-T2",
+        "E13-T3",
+        "E13-T4"
+      ]
+    },
+    {
+      "id": "E14",
+      "title": "Privacy and data access",
+      "path": "Plan/E14-Privacy-and-data-access/E14.md",
+      "phase": "Local implementation and qualification",
+      "tasks": [
+        "E14-T1",
+        "E14-T2",
+        "E14-T3",
+        "E14-T4"
+      ]
+    },
+    {
+      "id": "E15",
+      "title": "Authentication and authorization",
+      "path": "Plan/E15-Authentication-and-authorization/E15.md",
+      "phase": "Local implementation and qualification",
+      "tasks": [
+        "E15-T1",
+        "E15-T2",
+        "E15-T3",
+        "E15-T4"
+      ]
+    },
+    {
+      "id": "E16",
+      "title": "Customer applications",
+      "path": "Plan/E16-Customer-applications/E16.md",
+      "phase": "Local implementation and qualification",
+      "tasks": [
+        "E16-T1",
+        "E16-T2",
+        "E16-T3",
+        "E16-T4"
+      ]
+    },
+    {
+      "id": "E17",
+      "title": "Operations and finance console",
+      "path": "Plan/E17-Operations-and-finance-console/E17.md",
+      "phase": "Local implementation and qualification",
+      "tasks": [
+        "E17-T1",
+        "E17-T2",
+        "E17-T3",
+        "E17-T4"
+      ]
+    },
+    {
+      "id": "E18",
+      "title": "Notifications and communication",
+      "path": "Plan/E18-Notifications-and-communication/E18.md",
+      "phase": "Local implementation and qualification",
+      "tasks": [
+        "E18-T1",
+        "E18-T2",
+        "E18-T3",
+        "E18-T4"
+      ]
+    },
+    {
+      "id": "E19",
+      "title": "API and external interoperability",
+      "path": "Plan/E19-API-and-external-interoperability/E19.md",
+      "phase": "Local implementation and qualification",
+      "tasks": [
+        "E19-T1",
+        "E19-T2",
+        "E19-T3",
+        "E19-T4"
+      ]
+    },
+    {
+      "id": "E20",
+      "title": "Financial correctness and property tests",
+      "path": "Plan/E20-Financial-correctness-and-property-tests/E20.md",
+      "phase": "Local implementation and qualification",
+      "tasks": [
+        "E20-T1",
+        "E20-T2",
+        "E20-T3",
+        "E20-T4"
+      ]
+    },
+    {
+      "id": "E21",
+      "title": "Security and operational resilience",
+      "path": "Plan/E21-Security-and-operational-resilience/E21.md",
+      "phase": "Local implementation and qualification",
+      "tasks": [
+        "E21-T1",
+        "E21-T2",
+        "E21-T3",
+        "E21-T4"
+      ]
+    },
+    {
+      "id": "E22",
+      "title": "Performance and capacity",
+      "path": "Plan/E22-Performance-and-capacity/E22.md",
+      "phase": "Local implementation and qualification",
+      "tasks": [
+        "E22-T1",
+        "E22-T2",
+        "E22-T3",
+        "E22-T4"
+      ]
+    },
+    {
+      "id": "E23",
+      "title": "Commitment-first product and accounting semantics",
+      "path": "Plan/E23-Commitment-first-product-and-accounting-semantics/E23.md",
+      "phase": "Architecture and feasibility",
+      "tasks": [
+        "E23-T1",
+        "E23-T2",
+        "E23-T3",
+        "E23-T4",
+        "E23-T5",
+        "E23-T6",
+        "E23-T7",
+        "E23-T8"
+      ]
+    },
+    {
+      "id": "E24",
+      "title": "Commitment scheduling and deterministic forecasting",
+      "path": "Plan/E24-Commitment-scheduling-and-deterministic-forecasting/E24.md",
+      "phase": "Local implementation and qualification",
+      "tasks": [
+        "E24-T1",
+        "E24-T2",
+        "E24-T3",
+        "E24-T4",
+        "E24-T5",
+        "E24-T6",
+        "E24-T7",
+        "E24-T8",
+        "E24-T9",
+        "E24-T10"
+      ]
+    },
+    {
+      "id": "E25",
+      "title": "Consent privacy and safe household collaboration",
+      "path": "Plan/E25-Consent-privacy-and-safe-household-collaboration/E25.md",
+      "phase": "Local implementation and qualification",
+      "tasks": [
+        "E25-T1",
+        "E25-T2",
+        "E25-T3",
+        "E25-T4",
+        "E25-T5",
+        "E25-T6"
+      ]
+    },
+    {
+      "id": "E26",
+      "title": "Ledger invariants and payment integrity",
+      "path": "Plan/E26-Ledger-invariants-and-payment-integrity/E26.md",
+      "phase": "Local implementation and qualification",
+      "tasks": [
+        "E26-T1",
+        "E26-T2",
+        "E26-T3",
+        "E26-T4",
+        "E26-T5",
+        "E26-T6",
+        "E26-T7",
+        "E26-T8",
+        "E26-T9",
+        "E26-T10"
+      ]
+    },
+    {
+      "id": "E27",
+      "title": "External account connectivity and settlement",
+      "path": "Plan/E27-External-account-connectivity-and-settlement/E27.md",
+      "phase": "Local implementation and qualification",
+      "tasks": [
+        "E27-T1",
+        "E27-T2",
+        "E27-T3",
+        "E27-T4",
+        "E27-T5",
+        "E27-T6",
+        "E27-T7",
+        "E27-T8"
+      ]
+    },
+    {
+      "id": "E28",
+      "title": "Regulatory controls and financial operations depth",
+      "path": "Plan/E28-Regulatory-controls-and-financial-operations-depth/E28.md",
+      "phase": "Local implementation and qualification",
+      "tasks": [
+        "E28-T1",
+        "E28-T2",
+        "E28-T3",
+        "E28-T4",
+        "E28-T5",
+        "E28-T6",
+        "E28-T7",
+        "E28-T8"
+      ]
+    },
+    {
+      "id": "E29",
+      "title": "Financial readiness and operations qualification",
+      "path": "Plan/E29-Financial-readiness-and-operations-qualification/E29.md",
+      "phase": "Local implementation and qualification",
+      "tasks": [
+        "E29-T1",
+        "E29-T2",
+        "E29-T3",
+        "E29-T4",
+        "E29-T5"
+      ]
+    },
+    {
+      "id": "E30",
+      "title": "Production readiness and external gates",
+      "path": "Plan/E30-Production-readiness-and-external-gates/E30.md",
+      "phase": "Local production readiness",
+      "tasks": [
+        "E30-T1",
+        "E30-T2",
+        "E30-T3"
+      ]
+    },
+    {
+      "id": "E31",
+      "title": "Hosting and final deployment",
+      "path": "Plan/E31-Hosting-and-final-deployment/E31.md",
+      "phase": "Final hosting and deployment",
+      "tasks": [
+        "E31-T1",
+        "E31-T2",
+        "E31-T3"
+      ]
+    }
+  ],
+  "tasks": [
+    {
+      "id": "E1-T1",
+      "title": "Define commitment-first financial product",
+      "path": "Plan/E1-Product-scope-and-financial-trust/E1-Task-1-Define-commitment-first-financial-product/E1-Task-1.md",
+      "kind": "integration",
+      "prerequisites": [],
+      "integrationPrerequisites": [],
+      "dependants": [
+        "E1-T2",
+        "E30-T1"
+      ],
+      "startDependants": [
+        "E30-T1"
+      ],
+      "related": [],
+      "status": "not-started"
+    },
+    {
+      "id": "E1-T2",
+      "title": "Define regulatory perimeter and rail boundaries",
+      "path": "Plan/E1-Product-scope-and-financial-trust/E1-Task-2-Define-regulatory-perimeter-and-rail-boundaries/E1-Task-2.md",
+      "kind": "integration",
+      "prerequisites": [],
+      "integrationPrerequisites": [
+        "E1-T1"
+      ],
+      "dependants": [
+        "E28-T1",
+        "E28-T2",
+        "E28-T3",
+        "E28-T4",
+        "E28-T5",
+        "E28-T6",
+        "E28-T7",
+        "E28-T8",
+        "E30-T1"
+      ],
+      "startDependants": [
+        "E30-T1"
+      ],
+      "related": [],
+      "status": "not-started"
+    },
+    {
+      "id": "E1-T3",
+      "title": "Establish reproducible synthetic workspace",
+      "path": "Plan/E1-Product-scope-and-financial-trust/E1-Task-3-Establish-reproducible-synthetic-workspace/E1-Task-3.md",
+      "kind": "integration",
+      "prerequisites": [],
+      "integrationPrerequisites": [
+        "E23-T1",
+        "E23-T2",
+        "E23-T3",
+        "E23-T4",
+        "E23-T6",
+        "E23-T7"
+      ],
+      "dependants": [
+        "E2-T1",
+        "E2-T2",
+        "E2-T3",
+        "E2-T4",
+        "E3-T1",
+        "E3-T2",
+        "E3-T3",
+        "E3-T4",
+        "E4-T1",
+        "E4-T2",
+        "E4-T3",
+        "E4-T4",
+        "E4-T5",
+        "E5-T1",
+        "E5-T2",
+        "E5-T3",
+        "E5-T4",
+        "E6-T1",
+        "E6-T2",
+        "E6-T3",
+        "E6-T4",
+        "E6-T5",
+        "E7-T1",
+        "E7-T2",
+        "E7-T3",
+        "E7-T4",
+        "E8-T1",
+        "E8-T2",
+        "E8-T3",
+        "E8-T4",
+        "E9-T1",
+        "E9-T2",
+        "E9-T3",
+        "E9-T4",
+        "E9-T5",
+        "E10-T1",
+        "E10-T2",
+        "E10-T3",
+        "E10-T4",
+        "E11-T1",
+        "E11-T2",
+        "E11-T3",
+        "E11-T4",
+        "E12-T1",
+        "E12-T2",
+        "E12-T3",
+        "E12-T4",
+        "E13-T1",
+        "E13-T2",
+        "E13-T3",
+        "E13-T4",
+        "E14-T1",
+        "E14-T2",
+        "E14-T3",
+        "E14-T4",
+        "E15-T1",
+        "E15-T2",
+        "E15-T3",
+        "E15-T4",
+        "E16-T1",
+        "E16-T2",
+        "E16-T3",
+        "E16-T4",
+        "E17-T1",
+        "E17-T2",
+        "E17-T3",
+        "E17-T4",
+        "E18-T1",
+        "E18-T2",
+        "E18-T3",
+        "E18-T4",
+        "E19-T1",
+        "E19-T2",
+        "E19-T3",
+        "E19-T4",
+        "E20-T1",
+        "E20-T2",
+        "E20-T3",
+        "E20-T4",
+        "E21-T1",
+        "E21-T2",
+        "E21-T3",
+        "E21-T4",
+        "E22-T1",
+        "E22-T2",
+        "E22-T3",
+        "E22-T4",
+        "E24-T1",
+        "E24-T2",
+        "E24-T3",
+        "E24-T4",
+        "E24-T5",
+        "E24-T6",
+        "E24-T7",
+        "E24-T8",
+        "E24-T9",
+        "E24-T10",
+        "E25-T1",
+        "E25-T2",
+        "E25-T3",
+        "E25-T4",
+        "E25-T5",
+        "E25-T6",
+        "E26-T1",
+        "E26-T2",
+        "E26-T3",
+        "E26-T4",
+        "E26-T5",
+        "E26-T6",
+        "E26-T7",
+        "E26-T8",
+        "E26-T9",
+        "E26-T10",
+        "E27-T1",
+        "E27-T2",
+        "E27-T3",
+        "E27-T4",
+        "E27-T5",
+        "E27-T6",
+        "E27-T7",
+        "E27-T8",
+        "E28-T1",
+        "E28-T2",
+        "E28-T3",
+        "E28-T4",
+        "E28-T5",
+        "E28-T6",
+        "E28-T7",
+        "E28-T8",
+        "E29-T1",
+        "E29-T2",
+        "E29-T3",
+        "E29-T4",
+        "E29-T5",
+        "E30-T1"
+      ],
+      "startDependants": [
+        "E2-T1",
+        "E2-T2",
+        "E2-T3",
+        "E2-T4",
+        "E3-T1",
+        "E3-T2",
+        "E3-T3",
+        "E3-T4",
+        "E4-T1",
+        "E4-T2",
+        "E4-T3",
+        "E4-T4",
+        "E4-T5",
+        "E5-T1",
+        "E5-T2",
+        "E5-T3",
+        "E5-T4",
+        "E6-T1",
+        "E6-T2",
+        "E6-T3",
+        "E6-T4",
+        "E6-T5",
+        "E7-T1",
+        "E7-T2",
+        "E7-T3",
+        "E7-T4",
+        "E8-T1",
+        "E8-T2",
+        "E8-T3",
+        "E8-T4",
+        "E9-T1",
+        "E9-T2",
+        "E9-T3",
+        "E9-T4",
+        "E9-T5",
+        "E10-T1",
+        "E10-T2",
+        "E10-T3",
+        "E10-T4",
+        "E11-T1",
+        "E11-T2",
+        "E11-T3",
+        "E11-T4",
+        "E12-T1",
+        "E12-T2",
+        "E12-T3",
+        "E12-T4",
+        "E13-T1",
+        "E13-T2",
+        "E13-T3",
+        "E13-T4",
+        "E14-T1",
+        "E14-T2",
+        "E14-T3",
+        "E14-T4",
+        "E15-T1",
+        "E15-T2",
+        "E15-T3",
+        "E15-T4",
+        "E16-T1",
+        "E16-T2",
+        "E16-T3",
+        "E16-T4",
+        "E17-T1",
+        "E17-T2",
+        "E17-T3",
+        "E17-T4",
+        "E18-T1",
+        "E18-T2",
+        "E18-T3",
+        "E18-T4",
+        "E19-T1",
+        "E19-T2",
+        "E19-T3",
+        "E19-T4",
+        "E20-T1",
+        "E20-T2",
+        "E20-T3",
+        "E20-T4",
+        "E21-T1",
+        "E21-T2",
+        "E21-T3",
+        "E21-T4",
+        "E22-T1",
+        "E22-T2",
+        "E22-T3",
+        "E22-T4",
+        "E24-T1",
+        "E24-T2",
+        "E24-T3",
+        "E24-T4",
+        "E24-T5",
+        "E24-T6",
+        "E24-T7",
+        "E24-T8",
+        "E24-T9",
+        "E24-T10",
+        "E25-T1",
+        "E25-T2",
+        "E25-T3",
+        "E25-T4",
+        "E25-T5",
+        "E25-T6",
+        "E26-T1",
+        "E26-T2",
+        "E26-T3",
+        "E26-T4",
+        "E26-T5",
+        "E26-T6",
+        "E26-T7",
+        "E26-T8",
+        "E26-T9",
+        "E26-T10",
+        "E27-T1",
+        "E27-T2",
+        "E27-T3",
+        "E27-T4",
+        "E27-T5",
+        "E27-T6",
+        "E27-T7",
+        "E27-T8",
+        "E28-T1",
+        "E28-T2",
+        "E28-T3",
+        "E28-T4",
+        "E28-T5",
+        "E28-T6",
+        "E28-T7",
+        "E28-T8",
+        "E29-T1",
+        "E29-T2",
+        "E29-T3",
+        "E29-T4",
+        "E29-T5",
+        "E30-T1"
+      ],
+      "related": [
+        "E23-T1",
+        "E23-T2",
+        "E23-T3",
+        "E23-T4",
+        "E23-T6",
+        "E23-T7"
+      ],
+      "status": "not-started"
+    },
+    {
+      "id": "E2-T1",
+      "title": "Implement exact monetary value types",
+      "path": "Plan/E2-Money-and-accounting-contracts/E2-Task-1-Implement-exact-monetary-value-types/E2-Task-1.md",
+      "kind": "integration",
+      "prerequisites": [
+        "E1-T3"
+      ],
+      "integrationPrerequisites": [],
+      "dependants": [
+        "E2-T2",
+        "E2-T4",
+        "E24-T1",
+        "E24-T2",
+        "E24-T3",
+        "E24-T4",
+        "E24-T5",
+        "E24-T6",
+        "E24-T7",
+        "E24-T8",
+        "E24-T9",
+        "E24-T10",
+        "E26-T1",
+        "E26-T2",
+        "E26-T3",
+        "E26-T4",
+        "E26-T5",
+        "E26-T6",
+        "E26-T7",
+        "E26-T8",
+        "E26-T9",
+        "E26-T10",
+        "E30-T1"
+      ],
+      "startDependants": [
+        "E30-T1"
+      ],
+      "related": [],
+      "status": "not-started"
+    },
+    {
+      "id": "E2-T2",
+      "title": "Model account and posting invariants",
+      "path": "Plan/E2-Money-and-accounting-contracts/E2-Task-2-Model-account-and-posting-invariants/E2-Task-2.md",
+      "kind": "integration",
+      "prerequisites": [
+        "E1-T3",
+        "E23-T3",
+        "E23-T5"
+      ],
+      "integrationPrerequisites": [
+        "E2-T1"
+      ],
+      "dependants": [
+        "E2-T3",
+        "E26-T1",
+        "E26-T2",
+        "E26-T3",
+        "E26-T4",
+        "E26-T5",
+        "E26-T6",
+        "E26-T7",
+        "E26-T8",
+        "E26-T9",
+        "E26-T10",
+        "E30-T1"
+      ],
+      "startDependants": [
+        "E30-T1"
+      ],
+      "related": [],
+      "status": "not-started"
+    },
+    {
+      "id": "E2-T3",
+      "title": "Implement versioned financial event schemas",
+      "path": "Plan/E2-Money-and-accounting-contracts/E2-Task-3-Implement-versioned-financial-event-schemas/E2-Task-3.md",
+      "kind": "integration",
+      "prerequisites": [
+        "E1-T3",
+        "E23-T3",
+        "E23-T5"
+      ],
+      "integrationPrerequisites": [
+        "E2-T2",
+        "E23-T4",
+        "E2-T4"
+      ],
+      "dependants": [
+        "E3-T1",
+        "E27-T1",
+        "E27-T2",
+        "E27-T3",
+        "E27-T4",
+        "E27-T5",
+        "E27-T6",
+        "E27-T7",
+        "E27-T8",
+        "E30-T1"
+      ],
+      "startDependants": [
+        "E30-T1"
+      ],
+      "related": [
+        "E23-T4",
+        "E23-T5"
+      ],
+      "status": "not-started"
+    },
+    {
+      "id": "E2-T4",
+      "title": "Implement monetary rounding policy registry",
+      "path": "Plan/E2-Money-and-accounting-contracts/E2-Task-4-Implement-monetary-rounding-policy-registry/E2-Task-4.md",
+      "kind": "engineering slice",
+      "prerequisites": [
+        "E1-T3",
+        "E23-T3",
+        "E23-T5"
+      ],
+      "integrationPrerequisites": [
+        "E2-T1"
+      ],
+      "dependants": [
+        "E2-T3",
+        "E30-T1"
+      ],
+      "startDependants": [
+        "E30-T1"
+      ],
+      "related": [],
+      "status": "not-started"
+    },
+    {
+      "id": "E3-T1",
+      "title": "Implement atomic journal posting",
+      "path": "Plan/E3-Double-entry-ledger-engine/E3-Task-1-Implement-atomic-journal-posting/E3-Task-1.md",
+      "kind": "integration",
+      "prerequisites": [
+        "E1-T3"
+      ],
+      "integrationPrerequisites": [
+        "E2-T3"
+      ],
+      "dependants": [
+        "E3-T2",
+        "E3-T4",
+        "E30-T1"
+      ],
+      "startDependants": [
+        "E30-T1"
+      ],
+      "related": [],
+      "status": "not-started"
+    },
+    {
+      "id": "E3-T2",
+      "title": "Implement concurrency and idempotency",
+      "path": "Plan/E3-Double-entry-ledger-engine/E3-Task-2-Implement-concurrency-and-idempotency/E3-Task-2.md",
+      "kind": "integration",
+      "prerequisites": [
+        "E1-T3",
+        "E23-T3",
+        "E23-T5"
+      ],
+      "integrationPrerequisites": [
+        "E3-T1"
+      ],
+      "dependants": [
+        "E3-T3",
+        "E30-T1"
+      ],
+      "startDependants": [
+        "E30-T1"
+      ],
+      "related": [],
+      "status": "not-started"
+    },
+    {
+      "id": "E3-T3",
+      "title": "Implement reversals and corrections",
+      "path": "Plan/E3-Double-entry-ledger-engine/E3-Task-3-Implement-reversals-and-corrections/E3-Task-3.md",
+      "kind": "integration",
+      "prerequisites": [
+        "E1-T3",
+        "E23-T3",
+        "E23-T5"
+      ],
+      "integrationPrerequisites": [
+        "E3-T2",
+        "E26-T1",
+        "E26-T2",
+        "E26-T3",
+        "E26-T4",
+        "E26-T5",
+        "E26-T6",
+        "E3-T4"
+      ],
+      "dependants": [
+        "E4-T1",
+        "E6-T1",
+        "E7-T1",
+        "E20-T1",
+        "E30-T1"
+      ],
+      "startDependants": [
+        "E30-T1"
+      ],
+      "related": [
+        "E26-T1",
+        "E26-T2",
+        "E26-T3",
+        "E26-T4",
+        "E26-T5",
+        "E26-T6"
+      ],
+      "status": "not-started"
+    },
+    {
+      "id": "E3-T4",
+      "title": "Implement ledger database constraints",
+      "path": "Plan/E3-Double-entry-ledger-engine/E3-Task-4-Implement-ledger-database-constraints/E3-Task-4.md",
+      "kind": "engineering slice",
+      "prerequisites": [
+        "E1-T3",
+        "E23-T3",
+        "E23-T5"
+      ],
+      "integrationPrerequisites": [
+        "E3-T1"
+      ],
+      "dependants": [
+        "E3-T3",
+        "E30-T1"
+      ],
+      "startDependants": [
+        "E30-T1"
+      ],
+      "related": [],
+      "status": "not-started"
+    },
+    {
+      "id": "E4-T1",
+      "title": "Implement balance projections",
+      "path": "Plan/E4-Ledger-queries-and-audit/E4-Task-1-Implement-balance-projections/E4-Task-1.md",
+      "kind": "integration",
+      "prerequisites": [
+        "E1-T3",
+        "E23-T3",
+        "E23-T5"
+      ],
+      "integrationPrerequisites": [
+        "E3-T3"
+      ],
+      "dependants": [
+        "E4-T2",
+        "E4-T4",
+        "E4-T5",
+        "E30-T1"
+      ],
+      "startDependants": [
+        "E30-T1"
+      ],
+      "related": [],
+      "status": "not-started"
+    },
+    {
+      "id": "E4-T2",
+      "title": "Implement statement and transaction history",
+      "path": "Plan/E4-Ledger-queries-and-audit/E4-Task-2-Implement-statement-and-transaction-history/E4-Task-2.md",
+      "kind": "integration",
+      "prerequisites": [
+        "E1-T3",
+        "E23-T3",
+        "E23-T5"
+      ],
+      "integrationPrerequisites": [
+        "E4-T1"
+      ],
+      "dependants": [
+        "E4-T3",
+        "E30-T1"
+      ],
+      "startDependants": [
+        "E30-T1"
+      ],
+      "related": [],
+      "status": "not-started"
+    },
+    {
+      "id": "E4-T3",
+      "title": "Implement ledger replay and integrity verification",
+      "path": "Plan/E4-Ledger-queries-and-audit/E4-Task-3-Implement-ledger-replay-and-integrity-verification/E4-Task-3.md",
+      "kind": "integration",
+      "prerequisites": [
+        "E1-T3",
+        "E23-T3",
+        "E23-T5"
+      ],
+      "integrationPrerequisites": [
+        "E4-T2",
+        "E26-T7",
+        "E26-T10",
+        "E4-T4",
+        "E4-T5"
+      ],
+      "dependants": [
+        "E7-T1",
+        "E11-T1",
+        "E16-T1",
+        "E20-T1",
+        "E30-T1"
+      ],
+      "startDependants": [
+        "E30-T1"
+      ],
+      "related": [
+        "E26-T7",
+        "E26-T10"
+      ],
+      "status": "not-started"
+    },
+    {
+      "id": "E4-T4",
+      "title": "Implement balance projection rebuild",
+      "path": "Plan/E4-Ledger-queries-and-audit/E4-Task-4-Implement-balance-projection-rebuild/E4-Task-4.md",
+      "kind": "engineering slice",
+      "prerequisites": [
+        "E1-T3",
+        "E23-T3",
+        "E23-T5"
+      ],
+      "integrationPrerequisites": [
+        "E4-T1"
+      ],
+      "dependants": [
+        "E4-T3",
+        "E30-T1"
+      ],
+      "startDependants": [
+        "E30-T1"
+      ],
+      "related": [],
+      "status": "not-started"
+    },
+    {
+      "id": "E4-T5",
+      "title": "Implement statement cutoff and audit export",
+      "path": "Plan/E4-Ledger-queries-and-audit/E4-Task-5-Implement-statement-cutoff-and-audit-export/E4-Task-5.md",
+      "kind": "engineering slice",
+      "prerequisites": [
+        "E1-T3",
+        "E23-T3",
+        "E23-T5"
+      ],
+      "integrationPrerequisites": [
+        "E4-T1"
+      ],
+      "dependants": [
+        "E4-T3",
+        "E30-T1"
+      ],
+      "startDependants": [
+        "E30-T1"
+      ],
+      "related": [],
+      "status": "not-started"
+    },
+    {
+      "id": "E5-T1",
+      "title": "Implement account enrollment and synthetic identity",
+      "path": "Plan/E5-Identity-and-household-membership/E5-Task-1-Implement-account-enrollment-and-synthetic-identity/E5-Task-1.md",
+      "kind": "integration",
+      "prerequisites": [
+        "E1-T3",
+        "E23-T3",
+        "E23-T5"
+      ],
+      "integrationPrerequisites": [],
+      "dependants": [
+        "E5-T2",
+        "E5-T4",
+        "E30-T1"
+      ],
+      "startDependants": [
+        "E30-T1"
+      ],
+      "related": [],
+      "status": "not-started"
+    },
+    {
+      "id": "E5-T2",
+      "title": "Implement household roles and invitation",
+      "path": "Plan/E5-Identity-and-household-membership/E5-Task-2-Implement-household-roles-and-invitation/E5-Task-2.md",
+      "kind": "integration",
+      "prerequisites": [
+        "E1-T3",
+        "E23-T3",
+        "E23-T5"
+      ],
+      "integrationPrerequisites": [
+        "E5-T1"
+      ],
+      "dependants": [
+        "E5-T3",
+        "E25-T1",
+        "E25-T2",
+        "E25-T3",
+        "E25-T4",
+        "E25-T5",
+        "E25-T6",
+        "E30-T1"
+      ],
+      "startDependants": [
+        "E30-T1"
+      ],
+      "related": [],
+      "status": "not-started"
+    },
+    {
+      "id": "E5-T3",
+      "title": "Implement identity verification integration contract",
+      "path": "Plan/E5-Identity-and-household-membership/E5-Task-3-Implement-identity-verification-integration-contract/E5-Task-3.md",
+      "kind": "integration",
+      "prerequisites": [
+        "E1-T3",
+        "E23-T3",
+        "E23-T5"
+      ],
+      "integrationPrerequisites": [
+        "E5-T2",
+        "E25-T1",
+        "E25-T2",
+        "E25-T4",
+        "E5-T4"
+      ],
+      "dependants": [
+        "E6-T1",
+        "E8-T1",
+        "E14-T1",
+        "E30-T1"
+      ],
+      "startDependants": [
+        "E30-T1"
+      ],
+      "related": [
+        "E25-T1",
+        "E25-T2",
+        "E25-T4"
+      ],
+      "status": "not-started"
+    },
+    {
+      "id": "E5-T4",
+      "title": "Implement membership invitation lifecycle",
+      "path": "Plan/E5-Identity-and-household-membership/E5-Task-4-Implement-membership-invitation-lifecycle/E5-Task-4.md",
+      "kind": "engineering slice",
+      "prerequisites": [
+        "E1-T3",
+        "E23-T3",
+        "E23-T5"
+      ],
+      "integrationPrerequisites": [
+        "E5-T1"
+      ],
+      "dependants": [
+        "E5-T3",
+        "E30-T1"
+      ],
+      "startDependants": [
+        "E30-T1"
+      ],
+      "related": [],
+      "status": "not-started"
+    },
+    {
+      "id": "E6-T1",
+      "title": "Implement account opening and ownership",
+      "path": "Plan/E6-Account-and-wallet-lifecycle/E6-Task-1-Implement-account-opening-and-ownership/E6-Task-1.md",
+      "kind": "integration",
+      "prerequisites": [
+        "E1-T3",
+        "E23-T3",
+        "E23-T5"
+      ],
+      "integrationPrerequisites": [
+        "E3-T3",
+        "E5-T3",
+        "E15-T3"
+      ],
+      "dependants": [
+        "E6-T2",
+        "E6-T4",
+        "E6-T5",
+        "E30-T1"
+      ],
+      "startDependants": [
+        "E30-T1"
+      ],
+      "related": [],
+      "status": "not-started"
+    },
+    {
+      "id": "E6-T2",
+      "title": "Implement account freezes and closures",
+      "path": "Plan/E6-Account-and-wallet-lifecycle/E6-Task-2-Implement-account-freezes-and-closures/E6-Task-2.md",
+      "kind": "integration",
+      "prerequisites": [
+        "E1-T3",
+        "E23-T3",
+        "E23-T5"
+      ],
+      "integrationPrerequisites": [
+        "E6-T1"
+      ],
+      "dependants": [
+        "E6-T3",
+        "E30-T1"
+      ],
+      "startDependants": [
+        "E30-T1"
+      ],
+      "related": [],
+      "status": "not-started"
+    },
+    {
+      "id": "E6-T3",
+      "title": "Implement account limits and capabilities",
+      "path": "Plan/E6-Account-and-wallet-lifecycle/E6-Task-3-Implement-account-limits-and-capabilities/E6-Task-3.md",
+      "kind": "integration",
+      "prerequisites": [
+        "E1-T3",
+        "E23-T3",
+        "E23-T5"
+      ],
+      "integrationPrerequisites": [
+        "E6-T2",
+        "E6-T4",
+        "E6-T5"
+      ],
+      "dependants": [
+        "E7-T1",
+        "E9-T1",
+        "E30-T1"
+      ],
+      "startDependants": [
+        "E30-T1"
+      ],
+      "related": [],
+      "status": "not-started"
+    },
+    {
+      "id": "E6-T4",
+      "title": "Implement account freeze and permitted action matrix",
+      "path": "Plan/E6-Account-and-wallet-lifecycle/E6-Task-4-Implement-account-freeze-and-permitted-action-matrix/E6-Task-4.md",
+      "kind": "engineering slice",
+      "prerequisites": [
+        "E1-T3",
+        "E23-T3",
+        "E23-T5"
+      ],
+      "integrationPrerequisites": [
+        "E6-T1"
+      ],
+      "dependants": [
+        "E6-T3",
+        "E30-T1"
+      ],
+      "startDependants": [
+        "E30-T1"
+      ],
+      "related": [],
+      "status": "not-started"
+    },
+    {
+      "id": "E6-T5",
+      "title": "Implement account closure reconciliation",
+      "path": "Plan/E6-Account-and-wallet-lifecycle/E6-Task-5-Implement-account-closure-reconciliation/E6-Task-5.md",
+      "kind": "engineering slice",
+      "prerequisites": [
+        "E1-T3",
+        "E23-T3",
+        "E23-T5"
+      ],
+      "integrationPrerequisites": [
+        "E6-T1"
+      ],
+      "dependants": [
+        "E6-T3",
+        "E30-T1"
+      ],
+      "startDependants": [
+        "E30-T1"
+      ],
+      "related": [],
+      "status": "not-started"
+    },
+    {
+      "id": "E7-T1",
+      "title": "Implement virtual pots and allocation ledger",
+      "path": "Plan/E7-Earmarks-and-committed-balances/E7-Task-1-Implement-virtual-pots-and-allocation-ledger/E7-Task-1.md",
+      "kind": "integration",
+      "prerequisites": [
+        "E1-T3",
+        "E23-T3",
+        "E23-T5"
+      ],
+      "integrationPrerequisites": [
+        "E3-T3",
+        "E4-T3",
+        "E6-T3"
+      ],
+      "dependants": [
+        "E7-T2",
+        "E7-T4",
+        "E30-T1"
+      ],
+      "startDependants": [
+        "E30-T1"
+      ],
+      "related": [],
+      "status": "not-started"
+    },
+    {
+      "id": "E7-T2",
+      "title": "Implement scheduled and recurring allocation rules",
+      "path": "Plan/E7-Earmarks-and-committed-balances/E7-Task-2-Implement-scheduled-and-recurring-allocation-rules/E7-Task-2.md",
+      "kind": "integration",
+      "prerequisites": [
+        "E1-T3",
+        "E23-T3",
+        "E23-T5"
+      ],
+      "integrationPrerequisites": [
+        "E7-T1"
+      ],
+      "dependants": [
+        "E7-T3",
+        "E30-T1"
+      ],
+      "startDependants": [
+        "E30-T1"
+      ],
+      "related": [],
+      "status": "not-started"
+    },
+    {
+      "id": "E7-T3",
+      "title": "Implement release and reallocation workflows",
+      "path": "Plan/E7-Earmarks-and-committed-balances/E7-Task-3-Implement-release-and-reallocation-workflows/E7-Task-3.md",
+      "kind": "integration",
+      "prerequisites": [
+        "E1-T3",
+        "E23-T3",
+        "E23-T5"
+      ],
+      "integrationPrerequisites": [
+        "E7-T2",
+        "E24-T4",
+        "E24-T7",
+        "E7-T4"
+      ],
+      "dependants": [
+        "E8-T1",
+        "E9-T1",
+        "E16-T1",
+        "E20-T1",
+        "E30-T1"
+      ],
+      "startDependants": [
+        "E30-T1"
+      ],
+      "related": [
+        "E24-T4",
+        "E24-T7"
+      ],
+      "status": "not-started"
+    },
+    {
+      "id": "E7-T4",
+      "title": "Implement earmark conservation invariant",
+      "path": "Plan/E7-Earmarks-and-committed-balances/E7-Task-4-Implement-earmark-conservation-invariant/E7-Task-4.md",
+      "kind": "engineering slice",
+      "prerequisites": [
+        "E1-T3",
+        "E23-T3",
+        "E23-T5"
+      ],
+      "integrationPrerequisites": [
+        "E7-T1"
+      ],
+      "dependants": [
+        "E7-T3",
+        "E30-T1"
+      ],
+      "startDependants": [
+        "E30-T1"
+      ],
+      "related": [],
+      "status": "not-started"
+    },
+    {
+      "id": "E8-T1",
+      "title": "Implement obligation and due date models",
+      "path": "Plan/E8-Bills-and-obligations/E8-Task-1-Implement-obligation-and-due-date-models/E8-Task-1.md",
+      "kind": "integration",
+      "prerequisites": [
+        "E1-T3",
+        "E23-T3",
+        "E23-T5"
+      ],
+      "integrationPrerequisites": [
+        "E5-T3",
+        "E7-T3"
+      ],
+      "dependants": [
+        "E8-T2",
+        "E8-T4",
+        "E30-T1"
+      ],
+      "startDependants": [
+        "E30-T1"
+      ],
+      "related": [],
+      "status": "not-started"
+    },
+    {
+      "id": "E8-T2",
+      "title": "Implement shared contribution calculation",
+      "path": "Plan/E8-Bills-and-obligations/E8-Task-2-Implement-shared-contribution-calculation/E8-Task-2.md",
+      "kind": "integration",
+      "prerequisites": [
+        "E1-T3",
+        "E23-T3",
+        "E23-T5"
+      ],
+      "integrationPrerequisites": [
+        "E8-T1"
+      ],
+      "dependants": [
+        "E8-T3",
+        "E30-T1"
+      ],
+      "startDependants": [
+        "E30-T1"
+      ],
+      "related": [],
+      "status": "not-started"
+    },
+    {
+      "id": "E8-T3",
+      "title": "Implement reminders and settlement tracking",
+      "path": "Plan/E8-Bills-and-obligations/E8-Task-3-Implement-reminders-and-settlement-tracking/E8-Task-3.md",
+      "kind": "integration",
+      "prerequisites": [
+        "E1-T3",
+        "E23-T3",
+        "E23-T5"
+      ],
+      "integrationPrerequisites": [
+        "E8-T2",
+        "E24-T1",
+        "E24-T2",
+        "E24-T3",
+        "E24-T5",
+        "E24-T6",
+        "E24-T8",
+        "E24-T9",
+        "E24-T10",
+        "E8-T4"
+      ],
+      "dependants": [
+        "E12-T1",
+        "E16-T1",
+        "E30-T1"
+      ],
+      "startDependants": [
+        "E30-T1"
+      ],
+      "related": [
+        "E24-T1",
+        "E24-T2",
+        "E24-T3",
+        "E24-T5",
+        "E24-T6",
+        "E24-T8",
+        "E24-T9",
+        "E24-T10"
+      ],
+      "status": "not-started"
+    },
+    {
+      "id": "E8-T4",
+      "title": "Implement obligation due window and status UI",
+      "path": "Plan/E8-Bills-and-obligations/E8-Task-4-Implement-obligation-due-window-and-status-UI/E8-Task-4.md",
+      "kind": "engineering slice",
+      "prerequisites": [
+        "E1-T3",
+        "E23-T3",
+        "E23-T5"
+      ],
+      "integrationPrerequisites": [
+        "E8-T1"
+      ],
+      "dependants": [
+        "E8-T3",
+        "E30-T1"
+      ],
+      "startDependants": [
+        "E30-T1"
+      ],
+      "related": [],
+      "status": "not-started"
+    },
+    {
+      "id": "E9-T1",
+      "title": "Implement payment intent state machine",
+      "path": "Plan/E9-Payment-intent-and-authorization/E9-Task-1-Implement-payment-intent-state-machine/E9-Task-1.md",
+      "kind": "integration",
+      "prerequisites": [
+        "E1-T3",
+        "E23-T3",
+        "E23-T5"
+      ],
+      "integrationPrerequisites": [
+        "E6-T3",
+        "E7-T3",
+        "E15-T3"
+      ],
+      "dependants": [
+        "E9-T2",
+        "E9-T4",
+        "E9-T5",
+        "E30-T1"
+      ],
+      "startDependants": [
+        "E30-T1"
+      ],
+      "related": [],
+      "status": "not-started"
+    },
+    {
+      "id": "E9-T2",
+      "title": "Implement approval and confirmation UX",
+      "path": "Plan/E9-Payment-intent-and-authorization/E9-Task-2-Implement-approval-and-confirmation-UX/E9-Task-2.md",
+      "kind": "integration",
+      "prerequisites": [
+        "E1-T3",
+        "E23-T3",
+        "E23-T5"
+      ],
+      "integrationPrerequisites": [
+        "E9-T1"
+      ],
+      "dependants": [
+        "E9-T3",
+        "E30-T1"
+      ],
+      "startDependants": [
+        "E30-T1"
+      ],
+      "related": [],
+      "status": "not-started"
+    },
+    {
+      "id": "E9-T3",
+      "title": "Implement outgoing payment reservation",
+      "path": "Plan/E9-Payment-intent-and-authorization/E9-Task-3-Implement-outgoing-payment-reservation/E9-Task-3.md",
+      "kind": "integration",
+      "prerequisites": [
+        "E1-T3",
+        "E23-T3",
+        "E23-T5"
+      ],
+      "integrationPrerequisites": [
+        "E9-T2",
+        "E26-T3",
+        "E26-T8",
+        "E9-T4",
+        "E9-T5"
+      ],
+      "dependants": [
+        "E10-T1",
+        "E13-T1",
+        "E16-T1",
+        "E18-T1",
+        "E20-T1",
+        "E30-T1"
+      ],
+      "startDependants": [
+        "E30-T1"
+      ],
+      "related": [
+        "E26-T3",
+        "E26-T8"
+      ],
+      "status": "not-started"
+    },
+    {
+      "id": "E9-T4",
+      "title": "Implement payment review and strong confirmation binding",
+      "path": "Plan/E9-Payment-intent-and-authorization/E9-Task-4-Implement-payment-review-and-strong-confirmation-binding/E9-Task-4.md",
+      "kind": "engineering slice",
+      "prerequisites": [
+        "E1-T3",
+        "E23-T3",
+        "E23-T5"
+      ],
+      "integrationPrerequisites": [
+        "E9-T1"
+      ],
+      "dependants": [
+        "E9-T3",
+        "E30-T1"
+      ],
+      "startDependants": [
+        "E30-T1"
+      ],
+      "related": [],
+      "status": "not-started"
+    },
+    {
+      "id": "E9-T5",
+      "title": "Implement payment state query and ambiguity handling",
+      "path": "Plan/E9-Payment-intent-and-authorization/E9-Task-5-Implement-payment-state-query-and-ambiguity-handling/E9-Task-5.md",
+      "kind": "engineering slice",
+      "prerequisites": [
+        "E1-T3",
+        "E23-T3",
+        "E23-T5"
+      ],
+      "integrationPrerequisites": [
+        "E9-T1"
+      ],
+      "dependants": [
+        "E9-T3",
+        "E30-T1"
+      ],
+      "startDependants": [
+        "E30-T1"
+      ],
+      "related": [],
+      "status": "not-started"
+    },
+    {
+      "id": "E10-T1",
+      "title": "Define provider-independent rail interface",
+      "path": "Plan/E10-Rail-adapters-and-incoming-events/E10-Task-1-Define-provider-independent-rail-interface/E10-Task-1.md",
+      "kind": "integration",
+      "prerequisites": [
+        "E1-T3",
+        "E23-T3",
+        "E23-T5"
+      ],
+      "integrationPrerequisites": [
+        "E9-T3"
+      ],
+      "dependants": [
+        "E10-T2",
+        "E10-T4",
+        "E27-T1",
+        "E27-T2",
+        "E27-T3",
+        "E27-T4",
+        "E27-T5",
+        "E27-T6",
+        "E27-T7",
+        "E27-T8",
+        "E30-T1"
+      ],
+      "startDependants": [
+        "E30-T1"
+      ],
+      "related": [],
+      "status": "not-started"
+    },
+    {
+      "id": "E10-T2",
+      "title": "Implement inbound payment processing",
+      "path": "Plan/E10-Rail-adapters-and-incoming-events/E10-Task-2-Implement-inbound-payment-processing/E10-Task-2.md",
+      "kind": "integration",
+      "prerequisites": [
+        "E1-T3",
+        "E23-T3",
+        "E23-T5"
+      ],
+      "integrationPrerequisites": [
+        "E10-T1"
+      ],
+      "dependants": [
+        "E10-T3",
+        "E30-T1"
+      ],
+      "startDependants": [
+        "E30-T1"
+      ],
+      "related": [],
+      "status": "not-started"
+    },
+    {
+      "id": "E10-T3",
+      "title": "Implement rail submission and recovery",
+      "path": "Plan/E10-Rail-adapters-and-incoming-events/E10-Task-3-Implement-rail-submission-and-recovery/E10-Task-3.md",
+      "kind": "integration",
+      "prerequisites": [
+        "E1-T3",
+        "E23-T3",
+        "E23-T5"
+      ],
+      "integrationPrerequisites": [
+        "E10-T2",
+        "E27-T1",
+        "E27-T4",
+        "E27-T5",
+        "E27-T8",
+        "E10-T4"
+      ],
+      "dependants": [
+        "E11-T1",
+        "E13-T1",
+        "E19-T1",
+        "E20-T1",
+        "E30-T1"
+      ],
+      "startDependants": [
+        "E30-T1"
+      ],
+      "related": [
+        "E27-T1",
+        "E27-T4",
+        "E27-T5",
+        "E27-T8"
+      ],
+      "status": "not-started"
+    },
+    {
+      "id": "E10-T4",
+      "title": "Implement provider capability and error taxonomy",
+      "path": "Plan/E10-Rail-adapters-and-incoming-events/E10-Task-4-Implement-provider-capability-and-error-taxonomy/E10-Task-4.md",
+      "kind": "engineering slice",
+      "prerequisites": [
+        "E1-T3",
+        "E23-T3",
+        "E23-T5"
+      ],
+      "integrationPrerequisites": [
+        "E10-T1"
+      ],
+      "dependants": [
+        "E10-T3",
+        "E30-T1"
+      ],
+      "startDependants": [
+        "E30-T1"
+      ],
+      "related": [],
+      "status": "not-started"
+    },
+    {
+      "id": "E11-T1",
+      "title": "Implement statement ingestion",
+      "path": "Plan/E11-Reconciliation-and-suspense/E11-Task-1-Implement-statement-ingestion/E11-Task-1.md",
+      "kind": "integration",
+      "prerequisites": [
+        "E1-T3",
+        "E23-T3",
+        "E23-T5"
+      ],
+      "integrationPrerequisites": [
+        "E4-T3",
+        "E10-T3"
+      ],
+      "dependants": [
+        "E11-T2",
+        "E11-T4",
+        "E30-T1"
+      ],
+      "startDependants": [
+        "E30-T1"
+      ],
+      "related": [],
+      "status": "not-started"
+    },
+    {
+      "id": "E11-T2",
+      "title": "Implement matching and discrepancy detection",
+      "path": "Plan/E11-Reconciliation-and-suspense/E11-Task-2-Implement-matching-and-discrepancy-detection/E11-Task-2.md",
+      "kind": "integration",
+      "prerequisites": [
+        "E1-T3",
+        "E23-T3",
+        "E23-T5"
+      ],
+      "integrationPrerequisites": [
+        "E11-T1"
+      ],
+      "dependants": [
+        "E11-T3",
+        "E30-T1"
+      ],
+      "startDependants": [
+        "E30-T1"
+      ],
+      "related": [],
+      "status": "not-started"
+    },
+    {
+      "id": "E11-T3",
+      "title": "Implement reconciliation operations",
+      "path": "Plan/E11-Reconciliation-and-suspense/E11-Task-3-Implement-reconciliation-operations/E11-Task-3.md",
+      "kind": "integration",
+      "prerequisites": [
+        "E1-T3",
+        "E23-T3",
+        "E23-T5"
+      ],
+      "integrationPrerequisites": [
+        "E11-T2",
+        "E27-T2",
+        "E27-T3",
+        "E27-T6",
+        "E11-T4"
+      ],
+      "dependants": [
+        "E12-T1",
+        "E17-T1",
+        "E20-T1",
+        "E22-T1",
+        "E30-T1"
+      ],
+      "startDependants": [
+        "E30-T1"
+      ],
+      "related": [
+        "E27-T2",
+        "E27-T3",
+        "E27-T6"
+      ],
+      "status": "not-started"
+    },
+    {
+      "id": "E11-T4",
+      "title": "Implement reconciliation exception ownership",
+      "path": "Plan/E11-Reconciliation-and-suspense/E11-Task-4-Implement-reconciliation-exception-ownership/E11-Task-4.md",
+      "kind": "engineering slice",
+      "prerequisites": [
+        "E1-T3",
+        "E23-T3",
+        "E23-T5"
+      ],
+      "integrationPrerequisites": [
+        "E11-T1"
+      ],
+      "dependants": [
+        "E11-T3",
+        "E30-T1"
+      ],
+      "startDependants": [
+        "E30-T1"
+      ],
+      "related": [],
+      "status": "not-started"
+    },
+    {
+      "id": "E12-T1",
+      "title": "Implement payment return flow",
+      "path": "Plan/E12-Returns-disputes-and-complaints/E12-Task-1-Implement-payment-return-flow/E12-Task-1.md",
+      "kind": "integration",
+      "prerequisites": [
+        "E1-T3",
+        "E23-T3",
+        "E23-T5"
+      ],
+      "integrationPrerequisites": [
+        "E8-T3",
+        "E11-T3"
+      ],
+      "dependants": [
+        "E12-T2",
+        "E12-T4",
+        "E30-T1"
+      ],
+      "startDependants": [
+        "E30-T1"
+      ],
+      "related": [],
+      "status": "not-started"
+    },
+    {
+      "id": "E12-T2",
+      "title": "Implement dispute and investigation cases",
+      "path": "Plan/E12-Returns-disputes-and-complaints/E12-Task-2-Implement-dispute-and-investigation-cases/E12-Task-2.md",
+      "kind": "integration",
+      "prerequisites": [
+        "E1-T3",
+        "E23-T3",
+        "E23-T5"
+      ],
+      "integrationPrerequisites": [
+        "E12-T1"
+      ],
+      "dependants": [
+        "E12-T3",
+        "E30-T1"
+      ],
+      "startDependants": [
+        "E30-T1"
+      ],
+      "related": [],
+      "status": "not-started"
+    },
+    {
+      "id": "E12-T3",
+      "title": "Implement complaint and resolution workflow",
+      "path": "Plan/E12-Returns-disputes-and-complaints/E12-Task-3-Implement-complaint-and-resolution-workflow/E12-Task-3.md",
+      "kind": "integration",
+      "prerequisites": [
+        "E1-T3",
+        "E23-T3",
+        "E23-T5"
+      ],
+      "integrationPrerequisites": [
+        "E12-T2",
+        "E27-T7",
+        "E12-T4"
+      ],
+      "dependants": [
+        "E16-T1",
+        "E17-T1",
+        "E18-T1",
+        "E20-T1",
+        "E30-T1"
+      ],
+      "startDependants": [
+        "E30-T1"
+      ],
+      "related": [
+        "E27-T7"
+      ],
+      "status": "not-started"
+    },
+    {
+      "id": "E12-T4",
+      "title": "Implement dispute evidence and payment status separation",
+      "path": "Plan/E12-Returns-disputes-and-complaints/E12-Task-4-Implement-dispute-evidence-and-payment-status-separation/E12-Task-4.md",
+      "kind": "engineering slice",
+      "prerequisites": [
+        "E1-T3",
+        "E23-T3",
+        "E23-T5"
+      ],
+      "integrationPrerequisites": [
+        "E12-T1"
+      ],
+      "dependants": [
+        "E12-T3",
+        "E30-T1"
+      ],
+      "startDependants": [
+        "E30-T1"
+      ],
+      "related": [],
+      "status": "not-started"
+    },
+    {
+      "id": "E13-T1",
+      "title": "Implement configurable transaction rules",
+      "path": "Plan/E13-Deterministic-fraud-and-risk-controls/E13-Task-1-Implement-configurable-transaction-rules/E13-Task-1.md",
+      "kind": "integration",
+      "prerequisites": [
+        "E1-T3",
+        "E23-T3",
+        "E23-T5"
+      ],
+      "integrationPrerequisites": [
+        "E9-T3",
+        "E10-T3",
+        "E15-T3"
+      ],
+      "dependants": [
+        "E13-T2",
+        "E13-T4",
+        "E30-T1"
+      ],
+      "startDependants": [
+        "E30-T1"
+      ],
+      "related": [],
+      "status": "not-started"
+    },
+    {
+      "id": "E13-T2",
+      "title": "Implement review queue and dual approval",
+      "path": "Plan/E13-Deterministic-fraud-and-risk-controls/E13-Task-2-Implement-review-queue-and-dual-approval/E13-Task-2.md",
+      "kind": "integration",
+      "prerequisites": [
+        "E1-T3",
+        "E23-T3",
+        "E23-T5"
+      ],
+      "integrationPrerequisites": [
+        "E13-T1"
+      ],
+      "dependants": [
+        "E13-T3",
+        "E30-T1"
+      ],
+      "startDependants": [
+        "E30-T1"
+      ],
+      "related": [],
+      "status": "not-started"
+    },
+    {
+      "id": "E13-T3",
+      "title": "Implement limits and rule simulation",
+      "path": "Plan/E13-Deterministic-fraud-and-risk-controls/E13-Task-3-Implement-limits-and-rule-simulation/E13-Task-3.md",
+      "kind": "integration",
+      "prerequisites": [
+        "E1-T3",
+        "E23-T3",
+        "E23-T5"
+      ],
+      "integrationPrerequisites": [
+        "E13-T2",
+        "E28-T3",
+        "E13-T4"
+      ],
+      "dependants": [
+        "E17-T1",
+        "E22-T1",
+        "E30-T1"
+      ],
+      "startDependants": [
+        "E30-T1"
+      ],
+      "related": [
+        "E28-T3"
+      ],
+      "status": "not-started"
+    },
+    {
+      "id": "E13-T4",
+      "title": "Implement risk rule version approval and rollback",
+      "path": "Plan/E13-Deterministic-fraud-and-risk-controls/E13-Task-4-Implement-risk-rule-version-approval-and-rollback/E13-Task-4.md",
+      "kind": "engineering slice",
+      "prerequisites": [
+        "E1-T3",
+        "E23-T3",
+        "E23-T5"
+      ],
+      "integrationPrerequisites": [
+        "E13-T1"
+      ],
+      "dependants": [
+        "E13-T3",
+        "E30-T1"
+      ],
+      "startDependants": [
+        "E30-T1"
+      ],
+      "related": [],
+      "status": "not-started"
+    },
+    {
+      "id": "E14-T1",
+      "title": "Implement field-level access and data minimization",
+      "path": "Plan/E14-Privacy-and-data-access/E14-Task-1-Implement-field-level-access-and-data-minimization/E14-Task-1.md",
+      "kind": "integration",
+      "prerequisites": [
+        "E1-T3",
+        "E23-T3",
+        "E23-T5"
+      ],
+      "integrationPrerequisites": [
+        "E5-T3",
+        "E15-T3"
+      ],
+      "dependants": [
+        "E14-T2",
+        "E14-T4",
+        "E30-T1"
+      ],
+      "startDependants": [
+        "E30-T1"
+      ],
+      "related": [],
+      "status": "not-started"
+    },
+    {
+      "id": "E14-T2",
+      "title": "Implement data access and export workflows",
+      "path": "Plan/E14-Privacy-and-data-access/E14-Task-2-Implement-data-access-and-export-workflows/E14-Task-2.md",
+      "kind": "integration",
+      "prerequisites": [
+        "E1-T3",
+        "E23-T3",
+        "E23-T5"
+      ],
+      "integrationPrerequisites": [
+        "E14-T1"
+      ],
+      "dependants": [
+        "E14-T3",
+        "E30-T1"
+      ],
+      "startDependants": [
+        "E30-T1"
+      ],
+      "related": [],
+      "status": "not-started"
+    },
+    {
+      "id": "E14-T3",
+      "title": "Implement retention and deletion policies",
+      "path": "Plan/E14-Privacy-and-data-access/E14-Task-3-Implement-retention-and-deletion-policies/E14-Task-3.md",
+      "kind": "integration",
+      "prerequisites": [
+        "E1-T3",
+        "E23-T3",
+        "E23-T5"
+      ],
+      "integrationPrerequisites": [
+        "E14-T2",
+        "E25-T1",
+        "E25-T5",
+        "E25-T6",
+        "E14-T4"
+      ],
+      "dependants": [
+        "E16-T1",
+        "E17-T1",
+        "E18-T1",
+        "E19-T1",
+        "E21-T1",
+        "E30-T1"
+      ],
+      "startDependants": [
+        "E30-T1"
+      ],
+      "related": [
+        "E25-T1",
+        "E25-T5",
+        "E25-T6"
+      ],
+      "status": "not-started"
+    },
+    {
+      "id": "E14-T4",
+      "title": "Implement PII inventory and deletion boundary",
+      "path": "Plan/E14-Privacy-and-data-access/E14-Task-4-Implement-PII-inventory-and-deletion-boundary/E14-Task-4.md",
+      "kind": "engineering slice",
+      "prerequisites": [
+        "E1-T3",
+        "E23-T3",
+        "E23-T5"
+      ],
+      "integrationPrerequisites": [
+        "E14-T1"
+      ],
+      "dependants": [
+        "E14-T3",
+        "E30-T1"
+      ],
+      "startDependants": [
+        "E30-T1"
+      ],
+      "related": [],
+      "status": "not-started"
+    },
+    {
+      "id": "E15-T1",
+      "title": "Implement secure session and credential lifecycle",
+      "path": "Plan/E15-Authentication-and-authorization/E15-Task-1-Implement-secure-session-and-credential-lifecycle/E15-Task-1.md",
+      "kind": "integration",
+      "prerequisites": [
+        "E1-T3"
+      ],
+      "integrationPrerequisites": [
+        "E23-T6"
+      ],
+      "dependants": [
+        "E15-T2",
+        "E15-T4",
+        "E30-T1"
+      ],
+      "startDependants": [
+        "E30-T1"
+      ],
+      "related": [],
+      "status": "not-started"
+    },
+    {
+      "id": "E15-T2",
+      "title": "Implement strong authorization and recovery",
+      "path": "Plan/E15-Authentication-and-authorization/E15-Task-2-Implement-strong-authorization-and-recovery/E15-Task-2.md",
+      "kind": "integration",
+      "prerequisites": [
+        "E1-T3",
+        "E23-T3",
+        "E23-T5"
+      ],
+      "integrationPrerequisites": [
+        "E15-T1"
+      ],
+      "dependants": [
+        "E15-T3",
+        "E30-T1"
+      ],
+      "startDependants": [
+        "E30-T1"
+      ],
+      "related": [],
+      "status": "not-started"
+    },
+    {
+      "id": "E15-T3",
+      "title": "Implement service roles and policy enforcement",
+      "path": "Plan/E15-Authentication-and-authorization/E15-Task-3-Implement-service-roles-and-policy-enforcement/E15-Task-3.md",
+      "kind": "integration",
+      "prerequisites": [
+        "E1-T3",
+        "E23-T3",
+        "E23-T5"
+      ],
+      "integrationPrerequisites": [
+        "E15-T2",
+        "E25-T2",
+        "E25-T3",
+        "E15-T4"
+      ],
+      "dependants": [
+        "E6-T1",
+        "E9-T1",
+        "E13-T1",
+        "E14-T1",
+        "E16-T1",
+        "E17-T1",
+        "E19-T1",
+        "E21-T1",
+        "E30-T1"
+      ],
+      "startDependants": [
+        "E30-T1"
+      ],
+      "related": [
+        "E25-T2",
+        "E25-T3"
+      ],
+      "status": "not-started"
+    },
+    {
+      "id": "E15-T4",
+      "title": "Implement session rotation and device revocation",
+      "path": "Plan/E15-Authentication-and-authorization/E15-Task-4-Implement-session-rotation-and-device-revocation/E15-Task-4.md",
+      "kind": "engineering slice",
+      "prerequisites": [
+        "E1-T3",
+        "E23-T3",
+        "E23-T5"
+      ],
+      "integrationPrerequisites": [
+        "E15-T1"
+      ],
+      "dependants": [
+        "E15-T3",
+        "E30-T1"
+      ],
+      "startDependants": [
+        "E30-T1"
+      ],
+      "related": [],
+      "status": "not-started"
+    },
+    {
+      "id": "E16-T1",
+      "title": "Implement accessible household dashboard",
+      "path": "Plan/E16-Customer-applications/E16-Task-1-Implement-accessible-household-dashboard/E16-Task-1.md",
+      "kind": "integration",
+      "prerequisites": [
+        "E1-T3",
+        "E23-T3",
+        "E23-T5"
+      ],
+      "integrationPrerequisites": [
+        "E4-T3",
+        "E7-T3",
+        "E8-T3",
+        "E9-T3",
+        "E12-T3",
+        "E14-T3",
+        "E15-T3"
+      ],
+      "dependants": [
+        "E16-T2",
+        "E16-T4",
+        "E30-T1"
+      ],
+      "startDependants": [
+        "E30-T1"
+      ],
+      "related": [],
+      "status": "not-started"
+    },
+    {
+      "id": "E16-T2",
+      "title": "Implement payments and allocation journeys",
+      "path": "Plan/E16-Customer-applications/E16-Task-2-Implement-payments-and-allocation-journeys/E16-Task-2.md",
+      "kind": "integration",
+      "prerequisites": [
+        "E1-T3",
+        "E23-T3",
+        "E23-T5"
+      ],
+      "integrationPrerequisites": [
+        "E16-T1"
+      ],
+      "dependants": [
+        "E16-T3",
+        "E30-T1"
+      ],
+      "startDependants": [
+        "E30-T1"
+      ],
+      "related": [],
+      "status": "not-started"
+    },
+    {
+      "id": "E16-T3",
+      "title": "Implement transaction and case views",
+      "path": "Plan/E16-Customer-applications/E16-Task-3-Implement-transaction-and-case-views/E16-Task-3.md",
+      "kind": "integration",
+      "prerequisites": [
+        "E1-T3",
+        "E23-T3",
+        "E23-T5"
+      ],
+      "integrationPrerequisites": [
+        "E16-T2",
+        "E16-T4"
+      ],
+      "dependants": [
+        "E30-T1"
+      ],
+      "startDependants": [
+        "E30-T1"
+      ],
+      "related": [],
+      "status": "not-started"
+    },
+    {
+      "id": "E16-T4",
+      "title": "Implement accessible forecast timeline and explanation",
+      "path": "Plan/E16-Customer-applications/E16-Task-4-Implement-accessible-forecast-timeline-and-explanation/E16-Task-4.md",
+      "kind": "engineering slice",
+      "prerequisites": [
+        "E1-T3",
+        "E23-T3",
+        "E23-T5"
+      ],
+      "integrationPrerequisites": [
+        "E16-T1"
+      ],
+      "dependants": [
+        "E16-T3",
+        "E30-T1"
+      ],
+      "startDependants": [
+        "E30-T1"
+      ],
+      "related": [],
+      "status": "not-started"
+    },
+    {
+      "id": "E17-T1",
+      "title": "Implement reconciliation and risk dashboards",
+      "path": "Plan/E17-Operations-and-finance-console/E17-Task-1-Implement-reconciliation-and-risk-dashboards/E17-Task-1.md",
+      "kind": "integration",
+      "prerequisites": [
+        "E1-T3",
+        "E23-T3",
+        "E23-T5"
+      ],
+      "integrationPrerequisites": [
+        "E11-T3",
+        "E12-T3",
+        "E13-T3",
+        "E14-T3",
+        "E15-T3"
+      ],
+      "dependants": [
+        "E17-T2",
+        "E17-T4",
+        "E30-T1"
+      ],
+      "startDependants": [
+        "E30-T1"
+      ],
+      "related": [],
+      "status": "not-started"
+    },
+    {
+      "id": "E17-T2",
+      "title": "Implement controlled financial adjustments",
+      "path": "Plan/E17-Operations-and-finance-console/E17-Task-2-Implement-controlled-financial-adjustments/E17-Task-2.md",
+      "kind": "integration",
+      "prerequisites": [
+        "E1-T3",
+        "E23-T3",
+        "E23-T5"
+      ],
+      "integrationPrerequisites": [
+        "E17-T1"
+      ],
+      "dependants": [
+        "E17-T3",
+        "E30-T1"
+      ],
+      "startDependants": [
+        "E30-T1"
+      ],
+      "related": [],
+      "status": "not-started"
+    },
+    {
+      "id": "E17-T3",
+      "title": "Implement customer support access controls",
+      "path": "Plan/E17-Operations-and-finance-console/E17-Task-3-Implement-customer-support-access-controls/E17-Task-3.md",
+      "kind": "integration",
+      "prerequisites": [
+        "E1-T3",
+        "E23-T3",
+        "E23-T5"
+      ],
+      "integrationPrerequisites": [
+        "E17-T2",
+        "E28-T4",
+        "E28-T5",
+        "E28-T6",
+        "E17-T4"
+      ],
+      "dependants": [
+        "E21-T1",
+        "E30-T1"
+      ],
+      "startDependants": [
+        "E30-T1"
+      ],
+      "related": [
+        "E28-T4",
+        "E28-T5",
+        "E28-T6"
+      ],
+      "status": "not-started"
+    },
+    {
+      "id": "E17-T4",
+      "title": "Implement finance ops least privilege",
+      "path": "Plan/E17-Operations-and-finance-console/E17-Task-4-Implement-finance-ops-least-privilege/E17-Task-4.md",
+      "kind": "engineering slice",
+      "prerequisites": [
+        "E1-T3",
+        "E23-T3",
+        "E23-T5"
+      ],
+      "integrationPrerequisites": [
+        "E17-T1"
+      ],
+      "dependants": [
+        "E17-T3",
+        "E30-T1"
+      ],
+      "startDependants": [
+        "E30-T1"
+      ],
+      "related": [],
+      "status": "not-started"
+    },
+    {
+      "id": "E18-T1",
+      "title": "Implement event-driven notifications",
+      "path": "Plan/E18-Notifications-and-communication/E18-Task-1-Implement-event-driven-notifications/E18-Task-1.md",
+      "kind": "integration",
+      "prerequisites": [
+        "E1-T3",
+        "E23-T3",
+        "E23-T5"
+      ],
+      "integrationPrerequisites": [
+        "E9-T3",
+        "E12-T3",
+        "E14-T3"
+      ],
+      "dependants": [
+        "E18-T2",
+        "E18-T4",
+        "E30-T1"
+      ],
+      "startDependants": [
+        "E30-T1"
+      ],
+      "related": [],
+      "status": "not-started"
+    },
+    {
+      "id": "E18-T2",
+      "title": "Implement secure inbox and communications history",
+      "path": "Plan/E18-Notifications-and-communication/E18-Task-2-Implement-secure-inbox-and-communications-history/E18-Task-2.md",
+      "kind": "integration",
+      "prerequisites": [
+        "E1-T3",
+        "E23-T3",
+        "E23-T5"
+      ],
+      "integrationPrerequisites": [
+        "E18-T1"
+      ],
+      "dependants": [
+        "E18-T3",
+        "E30-T1"
+      ],
+      "startDependants": [
+        "E30-T1"
+      ],
+      "related": [],
+      "status": "not-started"
+    },
+    {
+      "id": "E18-T3",
+      "title": "Implement notification failure and accessibility",
+      "path": "Plan/E18-Notifications-and-communication/E18-Task-3-Implement-notification-failure-and-accessibility/E18-Task-3.md",
+      "kind": "integration",
+      "prerequisites": [
+        "E1-T3",
+        "E23-T3",
+        "E23-T5"
+      ],
+      "integrationPrerequisites": [
+        "E18-T2",
+        "E18-T4"
+      ],
+      "dependants": [
+        "E22-T1",
+        "E30-T1"
+      ],
+      "startDependants": [
+        "E30-T1"
+      ],
+      "related": [],
+      "status": "not-started"
+    },
+    {
+      "id": "E18-T4",
+      "title": "Implement notification outbox and idempotent delivery",
+      "path": "Plan/E18-Notifications-and-communication/E18-Task-4-Implement-notification-outbox-and-idempotent-delivery/E18-Task-4.md",
+      "kind": "engineering slice",
+      "prerequisites": [
+        "E1-T3",
+        "E23-T3",
+        "E23-T5"
+      ],
+      "integrationPrerequisites": [
+        "E18-T1"
+      ],
+      "dependants": [
+        "E18-T3",
+        "E30-T1"
+      ],
+      "startDependants": [
+        "E30-T1"
+      ],
+      "related": [],
+      "status": "not-started"
+    },
+    {
+      "id": "E19-T1",
+      "title": "Implement versioned public API",
+      "path": "Plan/E19-API-and-external-interoperability/E19-Task-1-Implement-versioned-public-API/E19-Task-1.md",
+      "kind": "integration",
+      "prerequisites": [
+        "E1-T3",
+        "E23-T3",
+        "E23-T5"
+      ],
+      "integrationPrerequisites": [
+        "E10-T3",
+        "E14-T3",
+        "E15-T3"
+      ],
+      "dependants": [
+        "E19-T2",
+        "E19-T4",
+        "E30-T1"
+      ],
+      "startDependants": [
+        "E30-T1"
+      ],
+      "related": [],
+      "status": "not-started"
+    },
+    {
+      "id": "E19-T2",
+      "title": "Implement event delivery and webhooks",
+      "path": "Plan/E19-API-and-external-interoperability/E19-Task-2-Implement-event-delivery-and-webhooks/E19-Task-2.md",
+      "kind": "integration",
+      "prerequisites": [
+        "E1-T3",
+        "E23-T3",
+        "E23-T5"
+      ],
+      "integrationPrerequisites": [
+        "E19-T1"
+      ],
+      "dependants": [
+        "E19-T3",
+        "E30-T1"
+      ],
+      "startDependants": [
+        "E30-T1"
+      ],
+      "related": [],
+      "status": "not-started"
+    },
+    {
+      "id": "E19-T3",
+      "title": "Implement consented external account adapter",
+      "path": "Plan/E19-API-and-external-interoperability/E19-Task-3-Implement-consented-external-account-adapter/E19-Task-3.md",
+      "kind": "integration",
+      "prerequisites": [
+        "E1-T3",
+        "E23-T3",
+        "E23-T5"
+      ],
+      "integrationPrerequisites": [
+        "E19-T2",
+        "E27-T1",
+        "E27-T2",
+        "E19-T4"
+      ],
+      "dependants": [
+        "E21-T1",
+        "E30-T1"
+      ],
+      "startDependants": [
+        "E30-T1"
+      ],
+      "related": [
+        "E27-T1",
+        "E27-T2"
+      ],
+      "status": "not-started"
+    },
+    {
+      "id": "E19-T4",
+      "title": "Implement API version and scope conformance",
+      "path": "Plan/E19-API-and-external-interoperability/E19-Task-4-Implement-API-version-and-scope-conformance/E19-Task-4.md",
+      "kind": "engineering slice",
+      "prerequisites": [
+        "E1-T3",
+        "E23-T3",
+        "E23-T5"
+      ],
+      "integrationPrerequisites": [
+        "E19-T1"
+      ],
+      "dependants": [
+        "E19-T3",
+        "E30-T1"
+      ],
+      "startDependants": [
+        "E30-T1"
+      ],
+      "related": [],
+      "status": "not-started"
+    },
+    {
+      "id": "E20-T1",
+      "title": "Build independent ledger oracle",
+      "path": "Plan/E20-Financial-correctness-and-property-tests/E20-Task-1-Build-independent-ledger-oracle/E20-Task-1.md",
+      "kind": "integration",
+      "prerequisites": [
+        "E1-T3",
+        "E23-T3",
+        "E23-T5"
+      ],
+      "integrationPrerequisites": [
+        "E3-T3",
+        "E4-T3",
+        "E7-T3",
+        "E9-T3",
+        "E10-T3",
+        "E11-T3",
+        "E12-T3"
+      ],
+      "dependants": [
+        "E20-T2",
+        "E20-T4",
+        "E30-T1"
+      ],
+      "startDependants": [
+        "E30-T1"
+      ],
+      "related": [],
+      "status": "not-started"
+    },
+    {
+      "id": "E20-T2",
+      "title": "Test concurrency and fault injection",
+      "path": "Plan/E20-Financial-correctness-and-property-tests/E20-Task-2-Test-concurrency-and-fault-injection/E20-Task-2.md",
+      "kind": "integration",
+      "prerequisites": [
+        "E1-T3",
+        "E23-T3",
+        "E23-T5"
+      ],
+      "integrationPrerequisites": [
+        "E20-T1"
+      ],
+      "dependants": [
+        "E20-T3",
+        "E30-T1"
+      ],
+      "startDependants": [
+        "E30-T1"
+      ],
+      "related": [],
+      "status": "not-started"
+    },
+    {
+      "id": "E20-T3",
+      "title": "Test time currency and rounding boundaries",
+      "path": "Plan/E20-Financial-correctness-and-property-tests/E20-Task-3-Test-time-currency-and-rounding-boundaries/E20-Task-3.md",
+      "kind": "integration",
+      "prerequisites": [
+        "E1-T3",
+        "E23-T3",
+        "E23-T5"
+      ],
+      "integrationPrerequisites": [
+        "E20-T2",
+        "E26-T10",
+        "E20-T4"
+      ],
+      "dependants": [
+        "E21-T1",
+        "E22-T1",
+        "E30-T1"
+      ],
+      "startDependants": [
+        "E30-T1"
+      ],
+      "related": [
+        "E26-T10"
+      ],
+      "status": "not-started"
+    },
+    {
+      "id": "E20-T4",
+      "title": "Implement ledger fault injection matrix",
+      "path": "Plan/E20-Financial-correctness-and-property-tests/E20-Task-4-Implement-ledger-fault-injection-matrix/E20-Task-4.md",
+      "kind": "engineering slice",
+      "prerequisites": [
+        "E1-T3",
+        "E23-T3",
+        "E23-T5"
+      ],
+      "integrationPrerequisites": [
+        "E20-T1"
+      ],
+      "dependants": [
+        "E20-T3",
+        "E30-T1"
+      ],
+      "startDependants": [
+        "E30-T1"
+      ],
+      "related": [],
+      "status": "not-started"
+    },
+    {
+      "id": "E21-T1",
+      "title": "Perform independent threat and privacy review",
+      "path": "Plan/E21-Security-and-operational-resilience/E21-Task-1-Perform-independent-threat-and-privacy-review/E21-Task-1.md",
+      "kind": "integration",
+      "prerequisites": [
+        "E1-T3",
+        "E23-T3",
+        "E23-T5"
+      ],
+      "integrationPrerequisites": [
+        "E14-T3",
+        "E15-T3",
+        "E17-T3",
+        "E19-T3",
+        "E20-T3"
+      ],
+      "dependants": [
+        "E21-T2",
+        "E21-T4",
+        "E30-T1"
+      ],
+      "startDependants": [
+        "E30-T1"
+      ],
+      "related": [],
+      "status": "not-started"
+    },
+    {
+      "id": "E21-T2",
+      "title": "Implement backup and disaster recovery",
+      "path": "Plan/E21-Security-and-operational-resilience/E21-Task-2-Implement-backup-and-disaster-recovery/E21-Task-2.md",
+      "kind": "integration",
+      "prerequisites": [
+        "E1-T3",
+        "E23-T3",
+        "E23-T5"
+      ],
+      "integrationPrerequisites": [
+        "E21-T1"
+      ],
+      "dependants": [
+        "E21-T3",
+        "E30-T1"
+      ],
+      "startDependants": [
+        "E30-T1"
+      ],
+      "related": [],
+      "status": "not-started"
+    },
+    {
+      "id": "E21-T3",
+      "title": "Rehearse incident and fraud response",
+      "path": "Plan/E21-Security-and-operational-resilience/E21-Task-3-Rehearse-incident-and-fraud-response/E21-Task-3.md",
+      "kind": "integration",
+      "prerequisites": [
+        "E1-T3",
+        "E23-T3",
+        "E23-T5"
+      ],
+      "integrationPrerequisites": [
+        "E21-T2",
+        "E28-T8",
+        "E21-T4"
+      ],
+      "dependants": [
+        "E30-T1"
+      ],
+      "startDependants": [
+        "E30-T1"
+      ],
+      "related": [
+        "E28-T8"
+      ],
+      "status": "not-started"
+    },
+    {
+      "id": "E21-T4",
+      "title": "Implement financial access and audit retention controls",
+      "path": "Plan/E21-Security-and-operational-resilience/E21-Task-4-Implement-financial-access-and-audit-retention-controls/E21-Task-4.md",
+      "kind": "engineering slice",
+      "prerequisites": [
+        "E1-T3",
+        "E23-T3",
+        "E23-T5"
+      ],
+      "integrationPrerequisites": [
+        "E21-T1"
+      ],
+      "dependants": [
+        "E21-T3",
+        "E30-T1"
+      ],
+      "startDependants": [
+        "E30-T1"
+      ],
+      "related": [],
+      "status": "not-started"
+    },
+    {
+      "id": "E22-T1",
+      "title": "Benchmark posting and balance queries",
+      "path": "Plan/E22-Performance-and-capacity/E22-Task-1-Benchmark-posting-and-balance-queries/E22-Task-1.md",
+      "kind": "integration",
+      "prerequisites": [
+        "E1-T3",
+        "E23-T3",
+        "E23-T5"
+      ],
+      "integrationPrerequisites": [
+        "E11-T3",
+        "E13-T3",
+        "E18-T3",
+        "E20-T3"
+      ],
+      "dependants": [
+        "E22-T2",
+        "E22-T4",
+        "E30-T1"
+      ],
+      "startDependants": [
+        "E30-T1"
+      ],
+      "related": [],
+      "status": "not-started"
+    },
+    {
+      "id": "E22-T2",
+      "title": "Optimize transactional hot paths",
+      "path": "Plan/E22-Performance-and-capacity/E22-Task-2-Optimize-transactional-hot-paths/E22-Task-2.md",
+      "kind": "integration",
+      "prerequisites": [
+        "E1-T3",
+        "E23-T3",
+        "E23-T5"
+      ],
+      "integrationPrerequisites": [
+        "E22-T1"
+      ],
+      "dependants": [
+        "E22-T3",
+        "E30-T1"
+      ],
+      "startDependants": [
+        "E30-T1"
+      ],
+      "related": [],
+      "status": "not-started"
+    },
+    {
+      "id": "E22-T3",
+      "title": "Stress recovery and long running processing",
+      "path": "Plan/E22-Performance-and-capacity/E22-Task-3-Stress-recovery-and-long-running-processing/E22-Task-3.md",
+      "kind": "integration",
+      "prerequisites": [
+        "E1-T3",
+        "E23-T3",
+        "E23-T5"
+      ],
+      "integrationPrerequisites": [
+        "E22-T2",
+        "E29-T1",
+        "E29-T2",
+        "E29-T3",
+        "E29-T4",
+        "E29-T5",
+        "E22-T4"
+      ],
+      "dependants": [
+        "E30-T1"
+      ],
+      "startDependants": [
+        "E30-T1"
+      ],
+      "related": [
+        "E29-T1",
+        "E29-T2",
+        "E29-T3",
+        "E29-T4",
+        "E29-T5"
+      ],
+      "status": "not-started"
+    },
+    {
+      "id": "E22-T4",
+      "title": "Implement representative financial load distribution",
+      "path": "Plan/E22-Performance-and-capacity/E22-Task-4-Implement-representative-financial-load-distribution/E22-Task-4.md",
+      "kind": "engineering slice",
+      "prerequisites": [
+        "E1-T3",
+        "E23-T3",
+        "E23-T5"
+      ],
+      "integrationPrerequisites": [
+        "E22-T1"
+      ],
+      "dependants": [
+        "E22-T3",
+        "E30-T1"
+      ],
+      "startDependants": [
+        "E30-T1"
+      ],
+      "related": [],
+      "status": "not-started"
+    },
+    {
+      "id": "E23-T1",
+      "title": "Define commitment-first product proposition",
+      "path": "Plan/E23-Commitment-first-product-and-accounting-semantics/E23-Task-1-Define-commitment-first-product-proposition/E23-Task-1.md",
+      "kind": "engineering slice",
+      "prerequisites": [],
+      "integrationPrerequisites": [],
+      "dependants": [
+        "E1-T3",
+        "E30-T1"
+      ],
+      "startDependants": [
+        "E30-T1"
+      ],
+      "related": [],
+      "status": "not-started"
+    },
+    {
+      "id": "E23-T2",
+      "title": "Define regulatory and integration perimeter early",
+      "path": "Plan/E23-Commitment-first-product-and-accounting-semantics/E23-Task-2-Define-regulatory-and-integration-perimeter-early/E23-Task-2.md",
+      "kind": "engineering slice",
+      "prerequisites": [],
+      "integrationPrerequisites": [],
+      "dependants": [
+        "E1-T3",
+        "E24-T1",
+        "E24-T2",
+        "E24-T3",
+        "E24-T4",
+        "E24-T5",
+        "E24-T6",
+        "E24-T7",
+        "E24-T8",
+        "E24-T9",
+        "E24-T10",
+        "E25-T1",
+        "E25-T2",
+        "E25-T3",
+        "E25-T4",
+        "E25-T5",
+        "E25-T6",
+        "E26-T1",
+        "E26-T2",
+        "E26-T3",
+        "E26-T4",
+        "E26-T5",
+        "E26-T6",
+        "E26-T7",
+        "E26-T8",
+        "E26-T9",
+        "E26-T10",
+        "E27-T1",
+        "E27-T2",
+        "E27-T3",
+        "E27-T4",
+        "E27-T5",
+        "E27-T6",
+        "E27-T7",
+        "E27-T8",
+        "E28-T1",
+        "E28-T2",
+        "E28-T3",
+        "E28-T4",
+        "E28-T5",
+        "E28-T6",
+        "E28-T7",
+        "E28-T8",
+        "E29-T1",
+        "E29-T2",
+        "E29-T3",
+        "E29-T4",
+        "E29-T5",
+        "E30-T1"
+      ],
+      "startDependants": [
+        "E30-T1"
+      ],
+      "related": [],
+      "status": "not-started"
+    },
+    {
+      "id": "E23-T3",
+      "title": "Specify temporal commitment model",
+      "path": "Plan/E23-Commitment-first-product-and-accounting-semantics/E23-Task-3-Specify-temporal-commitment-model/E23-Task-3.md",
+      "kind": "engineering slice",
+      "prerequisites": [],
+      "integrationPrerequisites": [],
+      "dependants": [
+        "E1-T3",
+        "E2-T2",
+        "E2-T3",
+        "E2-T4",
+        "E3-T2",
+        "E3-T3",
+        "E3-T4",
+        "E4-T1",
+        "E4-T2",
+        "E4-T3",
+        "E4-T4",
+        "E4-T5",
+        "E5-T1",
+        "E5-T2",
+        "E5-T3",
+        "E5-T4",
+        "E6-T1",
+        "E6-T2",
+        "E6-T3",
+        "E6-T4",
+        "E6-T5",
+        "E7-T1",
+        "E7-T2",
+        "E7-T3",
+        "E7-T4",
+        "E8-T1",
+        "E8-T2",
+        "E8-T3",
+        "E8-T4",
+        "E9-T1",
+        "E9-T2",
+        "E9-T3",
+        "E9-T4",
+        "E9-T5",
+        "E10-T1",
+        "E10-T2",
+        "E10-T3",
+        "E10-T4",
+        "E11-T1",
+        "E11-T2",
+        "E11-T3",
+        "E11-T4",
+        "E12-T1",
+        "E12-T2",
+        "E12-T3",
+        "E12-T4",
+        "E13-T1",
+        "E13-T2",
+        "E13-T3",
+        "E13-T4",
+        "E14-T1",
+        "E14-T2",
+        "E14-T3",
+        "E14-T4",
+        "E15-T2",
+        "E15-T3",
+        "E15-T4",
+        "E16-T1",
+        "E16-T2",
+        "E16-T3",
+        "E16-T4",
+        "E17-T1",
+        "E17-T2",
+        "E17-T3",
+        "E17-T4",
+        "E18-T1",
+        "E18-T2",
+        "E18-T3",
+        "E18-T4",
+        "E19-T1",
+        "E19-T2",
+        "E19-T3",
+        "E19-T4",
+        "E20-T1",
+        "E20-T2",
+        "E20-T3",
+        "E20-T4",
+        "E21-T1",
+        "E21-T2",
+        "E21-T3",
+        "E21-T4",
+        "E22-T1",
+        "E22-T2",
+        "E22-T3",
+        "E22-T4",
+        "E23-T5",
+        "E24-T1",
+        "E24-T2",
+        "E24-T3",
+        "E24-T4",
+        "E24-T5",
+        "E24-T6",
+        "E24-T7",
+        "E24-T8",
+        "E24-T9",
+        "E24-T10",
+        "E25-T1",
+        "E25-T2",
+        "E25-T3",
+        "E25-T4",
+        "E25-T5",
+        "E25-T6",
+        "E26-T1",
+        "E26-T2",
+        "E26-T3",
+        "E26-T4",
+        "E26-T5",
+        "E26-T6",
+        "E26-T7",
+        "E26-T8",
+        "E26-T9",
+        "E26-T10",
+        "E27-T1",
+        "E27-T2",
+        "E27-T3",
+        "E27-T4",
+        "E27-T5",
+        "E27-T6",
+        "E27-T7",
+        "E27-T8",
+        "E28-T1",
+        "E28-T2",
+        "E28-T3",
+        "E28-T4",
+        "E28-T5",
+        "E28-T6",
+        "E28-T7",
+        "E28-T8",
+        "E29-T1",
+        "E29-T2",
+        "E29-T3",
+        "E29-T4",
+        "E29-T5",
+        "E30-T1"
+      ],
+      "startDependants": [
+        "E2-T2",
+        "E2-T3",
+        "E2-T4",
+        "E3-T2",
+        "E3-T3",
+        "E3-T4",
+        "E4-T1",
+        "E4-T2",
+        "E4-T3",
+        "E4-T4",
+        "E4-T5",
+        "E5-T1",
+        "E5-T2",
+        "E5-T3",
+        "E5-T4",
+        "E6-T1",
+        "E6-T2",
+        "E6-T3",
+        "E6-T4",
+        "E6-T5",
+        "E7-T1",
+        "E7-T2",
+        "E7-T3",
+        "E7-T4",
+        "E8-T1",
+        "E8-T2",
+        "E8-T3",
+        "E8-T4",
+        "E9-T1",
+        "E9-T2",
+        "E9-T3",
+        "E9-T4",
+        "E9-T5",
+        "E10-T1",
+        "E10-T2",
+        "E10-T3",
+        "E10-T4",
+        "E11-T1",
+        "E11-T2",
+        "E11-T3",
+        "E11-T4",
+        "E12-T1",
+        "E12-T2",
+        "E12-T3",
+        "E12-T4",
+        "E13-T1",
+        "E13-T2",
+        "E13-T3",
+        "E13-T4",
+        "E14-T1",
+        "E14-T2",
+        "E14-T3",
+        "E14-T4",
+        "E15-T2",
+        "E15-T3",
+        "E15-T4",
+        "E16-T1",
+        "E16-T2",
+        "E16-T3",
+        "E16-T4",
+        "E17-T1",
+        "E17-T2",
+        "E17-T3",
+        "E17-T4",
+        "E18-T1",
+        "E18-T2",
+        "E18-T3",
+        "E18-T4",
+        "E19-T1",
+        "E19-T2",
+        "E19-T3",
+        "E19-T4",
+        "E20-T1",
+        "E20-T2",
+        "E20-T3",
+        "E20-T4",
+        "E21-T1",
+        "E21-T2",
+        "E21-T3",
+        "E21-T4",
+        "E22-T1",
+        "E22-T2",
+        "E22-T3",
+        "E22-T4",
+        "E23-T5",
+        "E24-T1",
+        "E24-T2",
+        "E24-T3",
+        "E24-T4",
+        "E24-T5",
+        "E24-T6",
+        "E24-T7",
+        "E24-T8",
+        "E24-T9",
+        "E24-T10",
+        "E25-T1",
+        "E25-T2",
+        "E25-T3",
+        "E25-T4",
+        "E25-T5",
+        "E25-T6",
+        "E26-T1",
+        "E26-T2",
+        "E26-T3",
+        "E26-T4",
+        "E26-T5",
+        "E26-T6",
+        "E26-T7",
+        "E26-T8",
+        "E26-T9",
+        "E26-T10",
+        "E27-T1",
+        "E27-T2",
+        "E27-T3",
+        "E27-T4",
+        "E27-T5",
+        "E27-T6",
+        "E27-T7",
+        "E27-T8",
+        "E28-T1",
+        "E28-T2",
+        "E28-T3",
+        "E28-T4",
+        "E28-T5",
+        "E28-T6",
+        "E28-T7",
+        "E28-T8",
+        "E29-T1",
+        "E29-T2",
+        "E29-T3",
+        "E29-T4",
+        "E29-T5",
+        "E30-T1"
+      ],
+      "related": [],
+      "status": "not-started"
+    },
+    {
+      "id": "E23-T4",
+      "title": "Specify time and currency semantics",
+      "path": "Plan/E23-Commitment-first-product-and-accounting-semantics/E23-Task-4-Specify-time-and-currency-semantics/E23-Task-4.md",
+      "kind": "engineering slice",
+      "prerequisites": [],
+      "integrationPrerequisites": [],
+      "dependants": [
+        "E1-T3",
+        "E2-T3",
+        "E23-T5",
+        "E24-T1",
+        "E24-T2",
+        "E24-T3",
+        "E24-T4",
+        "E24-T5",
+        "E24-T6",
+        "E24-T7",
+        "E24-T8",
+        "E24-T9",
+        "E24-T10",
+        "E25-T1",
+        "E25-T2",
+        "E25-T3",
+        "E25-T4",
+        "E25-T5",
+        "E25-T6",
+        "E26-T1",
+        "E26-T2",
+        "E26-T3",
+        "E26-T4",
+        "E26-T5",
+        "E26-T6",
+        "E26-T7",
+        "E26-T8",
+        "E26-T9",
+        "E26-T10",
+        "E27-T1",
+        "E27-T2",
+        "E27-T3",
+        "E27-T4",
+        "E27-T5",
+        "E27-T6",
+        "E27-T7",
+        "E27-T8",
+        "E28-T1",
+        "E28-T2",
+        "E28-T3",
+        "E28-T4",
+        "E28-T5",
+        "E28-T6",
+        "E28-T7",
+        "E28-T8",
+        "E29-T1",
+        "E29-T2",
+        "E29-T3",
+        "E29-T4",
+        "E29-T5",
+        "E30-T1"
+      ],
+      "startDependants": [
+        "E23-T5",
+        "E30-T1"
+      ],
+      "related": [],
+      "status": "not-started"
+    },
+    {
+      "id": "E23-T5",
+      "title": "Specify ledger versus forecast invariants",
+      "path": "Plan/E23-Commitment-first-product-and-accounting-semantics/E23-Task-5-Specify-ledger-versus-forecast-invariants/E23-Task-5.md",
+      "kind": "engineering slice",
+      "prerequisites": [
+        "E23-T3",
+        "E23-T4"
+      ],
+      "integrationPrerequisites": [],
+      "dependants": [
+        "E2-T2",
+        "E2-T3",
+        "E2-T4",
+        "E3-T2",
+        "E3-T3",
+        "E3-T4",
+        "E4-T1",
+        "E4-T2",
+        "E4-T3",
+        "E4-T4",
+        "E4-T5",
+        "E5-T1",
+        "E5-T2",
+        "E5-T3",
+        "E5-T4",
+        "E6-T1",
+        "E6-T2",
+        "E6-T3",
+        "E6-T4",
+        "E6-T5",
+        "E7-T1",
+        "E7-T2",
+        "E7-T3",
+        "E7-T4",
+        "E8-T1",
+        "E8-T2",
+        "E8-T3",
+        "E8-T4",
+        "E9-T1",
+        "E9-T2",
+        "E9-T3",
+        "E9-T4",
+        "E9-T5",
+        "E10-T1",
+        "E10-T2",
+        "E10-T3",
+        "E10-T4",
+        "E11-T1",
+        "E11-T2",
+        "E11-T3",
+        "E11-T4",
+        "E12-T1",
+        "E12-T2",
+        "E12-T3",
+        "E12-T4",
+        "E13-T1",
+        "E13-T2",
+        "E13-T3",
+        "E13-T4",
+        "E14-T1",
+        "E14-T2",
+        "E14-T3",
+        "E14-T4",
+        "E15-T2",
+        "E15-T3",
+        "E15-T4",
+        "E16-T1",
+        "E16-T2",
+        "E16-T3",
+        "E16-T4",
+        "E17-T1",
+        "E17-T2",
+        "E17-T3",
+        "E17-T4",
+        "E18-T1",
+        "E18-T2",
+        "E18-T3",
+        "E18-T4",
+        "E19-T1",
+        "E19-T2",
+        "E19-T3",
+        "E19-T4",
+        "E20-T1",
+        "E20-T2",
+        "E20-T3",
+        "E20-T4",
+        "E21-T1",
+        "E21-T2",
+        "E21-T3",
+        "E21-T4",
+        "E22-T1",
+        "E22-T2",
+        "E22-T3",
+        "E22-T4",
+        "E24-T1",
+        "E24-T2",
+        "E24-T3",
+        "E24-T4",
+        "E24-T5",
+        "E24-T6",
+        "E24-T7",
+        "E24-T8",
+        "E24-T9",
+        "E24-T10",
+        "E25-T1",
+        "E25-T2",
+        "E25-T3",
+        "E25-T4",
+        "E25-T5",
+        "E25-T6",
+        "E26-T1",
+        "E26-T2",
+        "E26-T3",
+        "E26-T4",
+        "E26-T5",
+        "E26-T6",
+        "E26-T7",
+        "E26-T8",
+        "E26-T9",
+        "E26-T10",
+        "E27-T1",
+        "E27-T2",
+        "E27-T3",
+        "E27-T4",
+        "E27-T5",
+        "E27-T6",
+        "E27-T7",
+        "E27-T8",
+        "E28-T1",
+        "E28-T2",
+        "E28-T3",
+        "E28-T4",
+        "E28-T5",
+        "E28-T6",
+        "E28-T7",
+        "E28-T8",
+        "E29-T1",
+        "E29-T2",
+        "E29-T3",
+        "E29-T4",
+        "E29-T5",
+        "E30-T1"
+      ],
+      "startDependants": [
+        "E2-T2",
+        "E2-T3",
+        "E2-T4",
+        "E3-T2",
+        "E3-T3",
+        "E3-T4",
+        "E4-T1",
+        "E4-T2",
+        "E4-T3",
+        "E4-T4",
+        "E4-T5",
+        "E5-T1",
+        "E5-T2",
+        "E5-T3",
+        "E5-T4",
+        "E6-T1",
+        "E6-T2",
+        "E6-T3",
+        "E6-T4",
+        "E6-T5",
+        "E7-T1",
+        "E7-T2",
+        "E7-T3",
+        "E7-T4",
+        "E8-T1",
+        "E8-T2",
+        "E8-T3",
+        "E8-T4",
+        "E9-T1",
+        "E9-T2",
+        "E9-T3",
+        "E9-T4",
+        "E9-T5",
+        "E10-T1",
+        "E10-T2",
+        "E10-T3",
+        "E10-T4",
+        "E11-T1",
+        "E11-T2",
+        "E11-T3",
+        "E11-T4",
+        "E12-T1",
+        "E12-T2",
+        "E12-T3",
+        "E12-T4",
+        "E13-T1",
+        "E13-T2",
+        "E13-T3",
+        "E13-T4",
+        "E14-T1",
+        "E14-T2",
+        "E14-T3",
+        "E14-T4",
+        "E15-T2",
+        "E15-T3",
+        "E15-T4",
+        "E16-T1",
+        "E16-T2",
+        "E16-T3",
+        "E16-T4",
+        "E17-T1",
+        "E17-T2",
+        "E17-T3",
+        "E17-T4",
+        "E18-T1",
+        "E18-T2",
+        "E18-T3",
+        "E18-T4",
+        "E19-T1",
+        "E19-T2",
+        "E19-T3",
+        "E19-T4",
+        "E20-T1",
+        "E20-T2",
+        "E20-T3",
+        "E20-T4",
+        "E21-T1",
+        "E21-T2",
+        "E21-T3",
+        "E21-T4",
+        "E22-T1",
+        "E22-T2",
+        "E22-T3",
+        "E22-T4",
+        "E24-T1",
+        "E24-T2",
+        "E24-T3",
+        "E24-T4",
+        "E24-T5",
+        "E24-T6",
+        "E24-T7",
+        "E24-T8",
+        "E24-T9",
+        "E24-T10",
+        "E25-T1",
+        "E25-T2",
+        "E25-T3",
+        "E25-T4",
+        "E25-T5",
+        "E25-T6",
+        "E26-T1",
+        "E26-T2",
+        "E26-T3",
+        "E26-T4",
+        "E26-T5",
+        "E26-T6",
+        "E26-T7",
+        "E26-T8",
+        "E26-T9",
+        "E26-T10",
+        "E27-T1",
+        "E27-T2",
+        "E27-T3",
+        "E27-T4",
+        "E27-T5",
+        "E27-T6",
+        "E27-T7",
+        "E27-T8",
+        "E28-T1",
+        "E28-T2",
+        "E28-T3",
+        "E28-T4",
+        "E28-T5",
+        "E28-T6",
+        "E28-T7",
+        "E28-T8",
+        "E29-T1",
+        "E29-T2",
+        "E29-T3",
+        "E29-T4",
+        "E29-T5",
+        "E30-T1"
+      ],
+      "related": [],
+      "status": "not-started"
+    },
+    {
+      "id": "E23-T6",
+      "title": "Define household privacy and anti-coercion threat model",
+      "path": "Plan/E23-Commitment-first-product-and-accounting-semantics/E23-Task-6-Define-household-privacy-and-anti-coercion-threat-model/E23-Task-6.md",
+      "kind": "engineering slice",
+      "prerequisites": [],
+      "integrationPrerequisites": [],
+      "dependants": [
+        "E1-T3",
+        "E15-T1",
+        "E24-T1",
+        "E24-T2",
+        "E24-T3",
+        "E24-T4",
+        "E24-T5",
+        "E24-T6",
+        "E24-T7",
+        "E24-T8",
+        "E24-T9",
+        "E24-T10",
+        "E25-T1",
+        "E25-T2",
+        "E25-T3",
+        "E25-T4",
+        "E25-T5",
+        "E25-T6",
+        "E26-T1",
+        "E26-T2",
+        "E26-T3",
+        "E26-T4",
+        "E26-T5",
+        "E26-T6",
+        "E26-T7",
+        "E26-T8",
+        "E26-T9",
+        "E26-T10",
+        "E27-T1",
+        "E27-T2",
+        "E27-T3",
+        "E27-T4",
+        "E27-T5",
+        "E27-T6",
+        "E27-T7",
+        "E27-T8",
+        "E28-T1",
+        "E28-T2",
+        "E28-T3",
+        "E28-T4",
+        "E28-T5",
+        "E28-T6",
+        "E28-T7",
+        "E28-T8",
+        "E29-T1",
+        "E29-T2",
+        "E29-T3",
+        "E29-T4",
+        "E29-T5",
+        "E30-T1"
+      ],
+      "startDependants": [
+        "E30-T1"
+      ],
+      "related": [],
+      "status": "not-started"
+    },
+    {
+      "id": "E23-T7",
+      "title": "Define payment state and unknown-outcome protocol",
+      "path": "Plan/E23-Commitment-first-product-and-accounting-semantics/E23-Task-7-Define-payment-state-and-unknown-outcome-protocol/E23-Task-7.md",
+      "kind": "engineering slice",
+      "prerequisites": [],
+      "integrationPrerequisites": [],
+      "dependants": [
+        "E1-T3",
+        "E24-T1",
+        "E24-T2",
+        "E24-T3",
+        "E24-T4",
+        "E24-T5",
+        "E24-T6",
+        "E24-T7",
+        "E24-T8",
+        "E24-T9",
+        "E24-T10",
+        "E25-T1",
+        "E25-T2",
+        "E25-T3",
+        "E25-T4",
+        "E25-T5",
+        "E25-T6",
+        "E26-T1",
+        "E26-T2",
+        "E26-T3",
+        "E26-T4",
+        "E26-T5",
+        "E26-T6",
+        "E26-T7",
+        "E26-T8",
+        "E26-T9",
+        "E26-T10",
+        "E27-T1",
+        "E27-T2",
+        "E27-T3",
+        "E27-T4",
+        "E27-T5",
+        "E27-T6",
+        "E27-T7",
+        "E27-T8",
+        "E28-T1",
+        "E28-T2",
+        "E28-T3",
+        "E28-T4",
+        "E28-T5",
+        "E28-T6",
+        "E28-T7",
+        "E28-T8",
+        "E29-T1",
+        "E29-T2",
+        "E29-T3",
+        "E29-T4",
+        "E29-T5",
+        "E30-T1"
+      ],
+      "startDependants": [
+        "E30-T1"
+      ],
+      "related": [],
+      "status": "not-started"
+    },
+    {
+      "id": "E23-T8",
+      "title": "Define local operational architecture and failure budgets",
+      "path": "Plan/E23-Commitment-first-product-and-accounting-semantics/E23-Task-8-Define-local-operational-architecture-and-failure-budgets/E23-Task-8.md",
+      "kind": "engineering slice",
+      "prerequisites": [],
+      "integrationPrerequisites": [],
+      "dependants": [
+        "E30-T1"
+      ],
+      "startDependants": [
+        "E30-T1"
+      ],
+      "related": [],
+      "status": "not-started"
+    },
+    {
+      "id": "E24-T1",
+      "title": "Implement recurrence expansion",
+      "path": "Plan/E24-Commitment-scheduling-and-deterministic-forecasting/E24-Task-1-Implement-recurrence-expansion/E24-Task-1.md",
+      "kind": "engineering slice",
+      "prerequisites": [
+        "E1-T3",
+        "E23-T3",
+        "E23-T5"
+      ],
+      "integrationPrerequisites": [
+        "E2-T1",
+        "E23-T2",
+        "E23-T4",
+        "E23-T6",
+        "E23-T7"
+      ],
+      "dependants": [
+        "E8-T3",
+        "E24-T5",
+        "E30-T1"
+      ],
+      "startDependants": [
+        "E24-T5",
+        "E30-T1"
+      ],
+      "related": [],
+      "status": "not-started"
+    },
+    {
+      "id": "E24-T2",
+      "title": "Implement expected income and uncertainty",
+      "path": "Plan/E24-Commitment-scheduling-and-deterministic-forecasting/E24-Task-2-Implement-expected-income-and-uncertainty/E24-Task-2.md",
+      "kind": "engineering slice",
+      "prerequisites": [
+        "E1-T3",
+        "E23-T3",
+        "E23-T5"
+      ],
+      "integrationPrerequisites": [
+        "E2-T1",
+        "E23-T2",
+        "E23-T4",
+        "E23-T6",
+        "E23-T7"
+      ],
+      "dependants": [
+        "E8-T3",
+        "E24-T5",
+        "E30-T1"
+      ],
+      "startDependants": [
+        "E24-T5",
+        "E30-T1"
+      ],
+      "related": [],
+      "status": "not-started"
+    },
+    {
+      "id": "E24-T3",
+      "title": "Implement commitment revision and lifecycle",
+      "path": "Plan/E24-Commitment-scheduling-and-deterministic-forecasting/E24-Task-3-Implement-commitment-revision-and-lifecycle/E24-Task-3.md",
+      "kind": "engineering slice",
+      "prerequisites": [
+        "E1-T3",
+        "E23-T3",
+        "E23-T5"
+      ],
+      "integrationPrerequisites": [
+        "E2-T1",
+        "E23-T2",
+        "E23-T4",
+        "E23-T6",
+        "E23-T7"
+      ],
+      "dependants": [
+        "E8-T3",
+        "E24-T5",
+        "E30-T1"
+      ],
+      "startDependants": [
+        "E24-T5",
+        "E30-T1"
+      ],
+      "related": [],
+      "status": "not-started"
+    },
+    {
+      "id": "E24-T4",
+      "title": "Implement multi-account available funds projection",
+      "path": "Plan/E24-Commitment-scheduling-and-deterministic-forecasting/E24-Task-4-Implement-multi-account-available-funds-projection/E24-Task-4.md",
+      "kind": "engineering slice",
+      "prerequisites": [
+        "E1-T3",
+        "E23-T3",
+        "E23-T5"
+      ],
+      "integrationPrerequisites": [
+        "E2-T1",
+        "E23-T2",
+        "E23-T4",
+        "E23-T6",
+        "E23-T7"
+      ],
+      "dependants": [
+        "E7-T3",
+        "E24-T5",
+        "E30-T1"
+      ],
+      "startDependants": [
+        "E24-T5",
+        "E30-T1"
+      ],
+      "related": [],
+      "status": "not-started"
+    },
+    {
+      "id": "E24-T5",
+      "title": "Implement time-ordered cash-flow solver",
+      "path": "Plan/E24-Commitment-scheduling-and-deterministic-forecasting/E24-Task-5-Implement-time-ordered-cash-flow-solver/E24-Task-5.md",
+      "kind": "engineering slice",
+      "prerequisites": [
+        "E24-T1",
+        "E24-T2",
+        "E24-T3",
+        "E24-T4",
+        "E1-T3",
+        "E23-T3",
+        "E23-T5"
+      ],
+      "integrationPrerequisites": [
+        "E2-T1",
+        "E23-T2",
+        "E23-T4",
+        "E23-T6",
+        "E23-T7"
+      ],
+      "dependants": [
+        "E8-T3",
+        "E24-T6",
+        "E24-T7",
+        "E24-T9",
+        "E24-T10",
+        "E30-T1"
+      ],
+      "startDependants": [
+        "E24-T6",
+        "E24-T7",
+        "E24-T9",
+        "E24-T10",
+        "E30-T1"
+      ],
+      "related": [],
+      "status": "not-started"
+    },
+    {
+      "id": "E24-T6",
+      "title": "Implement deterministic scenario engine",
+      "path": "Plan/E24-Commitment-scheduling-and-deterministic-forecasting/E24-Task-6-Implement-deterministic-scenario-engine/E24-Task-6.md",
+      "kind": "engineering slice",
+      "prerequisites": [
+        "E24-T5",
+        "E1-T3",
+        "E23-T3",
+        "E23-T5"
+      ],
+      "integrationPrerequisites": [
+        "E2-T1",
+        "E23-T2",
+        "E23-T4",
+        "E23-T6",
+        "E23-T7"
+      ],
+      "dependants": [
+        "E8-T3",
+        "E24-T9",
+        "E24-T10",
+        "E30-T1"
+      ],
+      "startDependants": [
+        "E24-T9",
+        "E24-T10",
+        "E30-T1"
+      ],
+      "related": [],
+      "status": "not-started"
+    },
+    {
+      "id": "E24-T7",
+      "title": "Implement obligation priority and funding policy",
+      "path": "Plan/E24-Commitment-scheduling-and-deterministic-forecasting/E24-Task-7-Implement-obligation-priority-and-funding-policy/E24-Task-7.md",
+      "kind": "engineering slice",
+      "prerequisites": [
+        "E24-T5",
+        "E1-T3",
+        "E23-T3",
+        "E23-T5"
+      ],
+      "integrationPrerequisites": [
+        "E2-T1",
+        "E23-T2",
+        "E23-T4",
+        "E23-T6",
+        "E23-T7"
+      ],
+      "dependants": [
+        "E7-T3",
+        "E24-T8",
+        "E30-T1"
+      ],
+      "startDependants": [
+        "E24-T8",
+        "E30-T1"
+      ],
+      "related": [],
+      "status": "not-started"
+    },
+    {
+      "id": "E24-T8",
+      "title": "Implement shared contribution formula",
+      "path": "Plan/E24-Commitment-scheduling-and-deterministic-forecasting/E24-Task-8-Implement-shared-contribution-formula/E24-Task-8.md",
+      "kind": "engineering slice",
+      "prerequisites": [
+        "E24-T7",
+        "E1-T3",
+        "E23-T3",
+        "E23-T5"
+      ],
+      "integrationPrerequisites": [
+        "E2-T1",
+        "E23-T2",
+        "E23-T4",
+        "E23-T6",
+        "E23-T7"
+      ],
+      "dependants": [
+        "E8-T3",
+        "E30-T1"
+      ],
+      "startDependants": [
+        "E30-T1"
+      ],
+      "related": [],
+      "status": "not-started"
+    },
+    {
+      "id": "E24-T9",
+      "title": "Implement rolling forecast snapshot and comparison",
+      "path": "Plan/E24-Commitment-scheduling-and-deterministic-forecasting/E24-Task-9-Implement-rolling-forecast-snapshot-and-comparison/E24-Task-9.md",
+      "kind": "engineering slice",
+      "prerequisites": [
+        "E24-T5",
+        "E24-T6",
+        "E1-T3",
+        "E23-T3",
+        "E23-T5"
+      ],
+      "integrationPrerequisites": [
+        "E2-T1",
+        "E23-T2",
+        "E23-T4",
+        "E23-T6",
+        "E23-T7"
+      ],
+      "dependants": [
+        "E8-T3",
+        "E24-T10",
+        "E30-T1"
+      ],
+      "startDependants": [
+        "E24-T10",
+        "E30-T1"
+      ],
+      "related": [],
+      "status": "not-started"
+    },
+    {
+      "id": "E24-T10",
+      "title": "Implement affordability explanation",
+      "path": "Plan/E24-Commitment-scheduling-and-deterministic-forecasting/E24-Task-10-Implement-affordability-explanation/E24-Task-10.md",
+      "kind": "engineering slice",
+      "prerequisites": [
+        "E24-T5",
+        "E24-T6",
+        "E24-T9",
+        "E1-T3",
+        "E23-T3",
+        "E23-T5"
+      ],
+      "integrationPrerequisites": [
+        "E2-T1",
+        "E23-T2",
+        "E23-T4",
+        "E23-T6",
+        "E23-T7"
+      ],
+      "dependants": [
+        "E8-T3",
+        "E30-T1"
+      ],
+      "startDependants": [
+        "E30-T1"
+      ],
+      "related": [],
+      "status": "not-started"
+    },
+    {
+      "id": "E25-T1",
+      "title": "Implement individual and shared visibility model",
+      "path": "Plan/E25-Consent-privacy-and-safe-household-collaboration/E25-Task-1-Implement-individual-and-shared-visibility-model/E25-Task-1.md",
+      "kind": "engineering slice",
+      "prerequisites": [
+        "E1-T3",
+        "E23-T3",
+        "E23-T5"
+      ],
+      "integrationPrerequisites": [
+        "E5-T2",
+        "E23-T2",
+        "E23-T4",
+        "E23-T6",
+        "E23-T7"
+      ],
+      "dependants": [
+        "E5-T3",
+        "E14-T3",
+        "E25-T2",
+        "E25-T3",
+        "E25-T4",
+        "E25-T5",
+        "E25-T6",
+        "E30-T1"
+      ],
+      "startDependants": [
+        "E25-T2",
+        "E25-T3",
+        "E25-T4",
+        "E25-T5",
+        "E25-T6",
+        "E30-T1"
+      ],
+      "related": [],
+      "status": "not-started"
+    },
+    {
+      "id": "E25-T2",
+      "title": "Implement scoped consent grant and revocation",
+      "path": "Plan/E25-Consent-privacy-and-safe-household-collaboration/E25-Task-2-Implement-scoped-consent-grant-and-revocation/E25-Task-2.md",
+      "kind": "engineering slice",
+      "prerequisites": [
+        "E25-T1",
+        "E1-T3",
+        "E23-T3",
+        "E23-T5"
+      ],
+      "integrationPrerequisites": [
+        "E5-T2",
+        "E23-T2",
+        "E23-T4",
+        "E23-T6",
+        "E23-T7"
+      ],
+      "dependants": [
+        "E5-T3",
+        "E15-T3",
+        "E25-T3",
+        "E25-T4",
+        "E25-T6",
+        "E30-T1"
+      ],
+      "startDependants": [
+        "E25-T3",
+        "E25-T4",
+        "E25-T6",
+        "E30-T1"
+      ],
+      "related": [],
+      "status": "not-started"
+    },
+    {
+      "id": "E25-T3",
+      "title": "Implement joint commitment approval",
+      "path": "Plan/E25-Consent-privacy-and-safe-household-collaboration/E25-Task-3-Implement-joint-commitment-approval/E25-Task-3.md",
+      "kind": "engineering slice",
+      "prerequisites": [
+        "E25-T1",
+        "E25-T2",
+        "E1-T3",
+        "E23-T3",
+        "E23-T5"
+      ],
+      "integrationPrerequisites": [
+        "E5-T2",
+        "E23-T2",
+        "E23-T4",
+        "E23-T6",
+        "E23-T7"
+      ],
+      "dependants": [
+        "E15-T3",
+        "E30-T1"
+      ],
+      "startDependants": [
+        "E30-T1"
+      ],
+      "related": [],
+      "status": "not-started"
+    },
+    {
+      "id": "E25-T4",
+      "title": "Implement safe leave and household separation",
+      "path": "Plan/E25-Consent-privacy-and-safe-household-collaboration/E25-Task-4-Implement-safe-leave-and-household-separation/E25-Task-4.md",
+      "kind": "engineering slice",
+      "prerequisites": [
+        "E25-T1",
+        "E25-T2",
+        "E1-T3",
+        "E23-T3",
+        "E23-T5"
+      ],
+      "integrationPrerequisites": [
+        "E5-T2",
+        "E23-T2",
+        "E23-T4",
+        "E23-T6",
+        "E23-T7"
+      ],
+      "dependants": [
+        "E5-T3",
+        "E30-T1"
+      ],
+      "startDependants": [
+        "E30-T1"
+      ],
+      "related": [],
+      "status": "not-started"
+    },
+    {
+      "id": "E25-T5",
+      "title": "Implement privacy-preserving notification delivery",
+      "path": "Plan/E25-Consent-privacy-and-safe-household-collaboration/E25-Task-5-Implement-privacy-preserving-notification-delivery/E25-Task-5.md",
+      "kind": "engineering slice",
+      "prerequisites": [
+        "E25-T1",
+        "E1-T3",
+        "E23-T3",
+        "E23-T5"
+      ],
+      "integrationPrerequisites": [
+        "E5-T2",
+        "E23-T2",
+        "E23-T4",
+        "E23-T6",
+        "E23-T7"
+      ],
+      "dependants": [
+        "E14-T3",
+        "E30-T1"
+      ],
+      "startDependants": [
+        "E30-T1"
+      ],
+      "related": [],
+      "status": "not-started"
+    },
+    {
+      "id": "E25-T6",
+      "title": "Implement abuse reporting and safe access recovery",
+      "path": "Plan/E25-Consent-privacy-and-safe-household-collaboration/E25-Task-6-Implement-abuse-reporting-and-safe-access-recovery/E25-Task-6.md",
+      "kind": "engineering slice",
+      "prerequisites": [
+        "E25-T1",
+        "E25-T2",
+        "E1-T3",
+        "E23-T3",
+        "E23-T5"
+      ],
+      "integrationPrerequisites": [
+        "E5-T2",
+        "E23-T2",
+        "E23-T4",
+        "E23-T6",
+        "E23-T7"
+      ],
+      "dependants": [
+        "E14-T3",
+        "E30-T1"
+      ],
+      "startDependants": [
+        "E30-T1"
+      ],
+      "related": [],
+      "status": "not-started"
+    },
+    {
+      "id": "E26-T1",
+      "title": "Implement journal entry invariant validation",
+      "path": "Plan/E26-Ledger-invariants-and-payment-integrity/E26-Task-1-Implement-journal-entry-invariant-validation/E26-Task-1.md",
+      "kind": "engineering slice",
+      "prerequisites": [
+        "E1-T3",
+        "E23-T3",
+        "E23-T5"
+      ],
+      "integrationPrerequisites": [
+        "E2-T1",
+        "E2-T2",
+        "E23-T2",
+        "E23-T4",
+        "E23-T6",
+        "E23-T7"
+      ],
+      "dependants": [
+        "E3-T3",
+        "E26-T3",
+        "E26-T4",
+        "E26-T5",
+        "E26-T6",
+        "E26-T7",
+        "E26-T9",
+        "E26-T10",
+        "E30-T1"
+      ],
+      "startDependants": [
+        "E26-T3",
+        "E26-T4",
+        "E26-T5",
+        "E26-T6",
+        "E26-T7",
+        "E26-T9",
+        "E26-T10",
+        "E30-T1"
+      ],
+      "related": [],
+      "status": "not-started"
+    },
+    {
+      "id": "E26-T2",
+      "title": "Implement account type and chart rules",
+      "path": "Plan/E26-Ledger-invariants-and-payment-integrity/E26-Task-2-Implement-account-type-and-chart-rules/E26-Task-2.md",
+      "kind": "engineering slice",
+      "prerequisites": [
+        "E1-T3",
+        "E23-T3",
+        "E23-T5"
+      ],
+      "integrationPrerequisites": [
+        "E2-T1",
+        "E2-T2",
+        "E23-T2",
+        "E23-T4",
+        "E23-T6",
+        "E23-T7"
+      ],
+      "dependants": [
+        "E3-T3",
+        "E26-T3",
+        "E26-T9",
+        "E30-T1"
+      ],
+      "startDependants": [
+        "E26-T3",
+        "E26-T9",
+        "E30-T1"
+      ],
+      "related": [],
+      "status": "not-started"
+    },
+    {
+      "id": "E26-T3",
+      "title": "Implement reservation ledger with expiry",
+      "path": "Plan/E26-Ledger-invariants-and-payment-integrity/E26-Task-3-Implement-reservation-ledger-with-expiry/E26-Task-3.md",
+      "kind": "engineering slice",
+      "prerequisites": [
+        "E26-T1",
+        "E26-T2",
+        "E1-T3",
+        "E23-T3",
+        "E23-T5"
+      ],
+      "integrationPrerequisites": [
+        "E2-T1",
+        "E2-T2",
+        "E23-T2",
+        "E23-T4",
+        "E23-T6",
+        "E23-T7"
+      ],
+      "dependants": [
+        "E3-T3",
+        "E9-T3",
+        "E26-T8",
+        "E26-T10",
+        "E30-T1"
+      ],
+      "startDependants": [
+        "E26-T8",
+        "E26-T10",
+        "E30-T1"
+      ],
+      "related": [],
+      "status": "not-started"
+    },
+    {
+      "id": "E26-T4",
+      "title": "Implement idempotency key request binding",
+      "path": "Plan/E26-Ledger-invariants-and-payment-integrity/E26-Task-4-Implement-idempotency-key-request-binding/E26-Task-4.md",
+      "kind": "engineering slice",
+      "prerequisites": [
+        "E26-T1",
+        "E1-T3",
+        "E23-T3",
+        "E23-T5"
+      ],
+      "integrationPrerequisites": [
+        "E2-T1",
+        "E2-T2",
+        "E23-T2",
+        "E23-T4",
+        "E23-T6",
+        "E23-T7"
+      ],
+      "dependants": [
+        "E3-T3",
+        "E26-T5",
+        "E26-T6",
+        "E26-T8",
+        "E30-T1"
+      ],
+      "startDependants": [
+        "E26-T5",
+        "E26-T6",
+        "E26-T8",
+        "E30-T1"
+      ],
+      "related": [],
+      "status": "not-started"
+    },
+    {
+      "id": "E26-T5",
+      "title": "Implement serializable posting and retry discipline",
+      "path": "Plan/E26-Ledger-invariants-and-payment-integrity/E26-Task-5-Implement-serializable-posting-and-retry-discipline/E26-Task-5.md",
+      "kind": "engineering slice",
+      "prerequisites": [
+        "E26-T1",
+        "E26-T4",
+        "E1-T3",
+        "E23-T3",
+        "E23-T5"
+      ],
+      "integrationPrerequisites": [
+        "E2-T1",
+        "E2-T2",
+        "E23-T2",
+        "E23-T4",
+        "E23-T6",
+        "E23-T7"
+      ],
+      "dependants": [
+        "E3-T3",
+        "E26-T8",
+        "E26-T10",
+        "E30-T1"
+      ],
+      "startDependants": [
+        "E26-T8",
+        "E26-T10",
+        "E30-T1"
+      ],
+      "related": [],
+      "status": "not-started"
+    },
+    {
+      "id": "E26-T6",
+      "title": "Implement reversal and correction chains",
+      "path": "Plan/E26-Ledger-invariants-and-payment-integrity/E26-Task-6-Implement-reversal-and-correction-chains/E26-Task-6.md",
+      "kind": "engineering slice",
+      "prerequisites": [
+        "E26-T1",
+        "E26-T4",
+        "E1-T3",
+        "E23-T3",
+        "E23-T5"
+      ],
+      "integrationPrerequisites": [
+        "E2-T1",
+        "E2-T2",
+        "E23-T2",
+        "E23-T4",
+        "E23-T6",
+        "E23-T7"
+      ],
+      "dependants": [
+        "E3-T3",
+        "E26-T10",
+        "E30-T1"
+      ],
+      "startDependants": [
+        "E26-T10",
+        "E30-T1"
+      ],
+      "related": [],
+      "status": "not-started"
+    },
+    {
+      "id": "E26-T7",
+      "title": "Implement immutable journal sequence and checkpoint verification",
+      "path": "Plan/E26-Ledger-invariants-and-payment-integrity/E26-Task-7-Implement-immutable-journal-sequence-and-checkpoint-verification/E26-Task-7.md",
+      "kind": "engineering slice",
+      "prerequisites": [
+        "E26-T1",
+        "E1-T3",
+        "E23-T3",
+        "E23-T5"
+      ],
+      "integrationPrerequisites": [
+        "E2-T1",
+        "E2-T2",
+        "E23-T2",
+        "E23-T4",
+        "E23-T6",
+        "E23-T7"
+      ],
+      "dependants": [
+        "E4-T3",
+        "E30-T1"
+      ],
+      "startDependants": [
+        "E30-T1"
+      ],
+      "related": [],
+      "status": "not-started"
+    },
+    {
+      "id": "E26-T8",
+      "title": "Implement payment reservation-to-settlement mapping",
+      "path": "Plan/E26-Ledger-invariants-and-payment-integrity/E26-Task-8-Implement-payment-reservation-to-settlement-mapping/E26-Task-8.md",
+      "kind": "engineering slice",
+      "prerequisites": [
+        "E26-T3",
+        "E26-T4",
+        "E26-T5",
+        "E1-T3",
+        "E23-T3",
+        "E23-T5"
+      ],
+      "integrationPrerequisites": [
+        "E2-T1",
+        "E2-T2",
+        "E23-T2",
+        "E23-T4",
+        "E23-T6",
+        "E23-T7"
+      ],
+      "dependants": [
+        "E9-T3",
+        "E26-T10",
+        "E30-T1"
+      ],
+      "startDependants": [
+        "E26-T10",
+        "E30-T1"
+      ],
+      "related": [],
+      "status": "not-started"
+    },
+    {
+      "id": "E26-T9",
+      "title": "Implement foreign currency and FX boundaries",
+      "path": "Plan/E26-Ledger-invariants-and-payment-integrity/E26-Task-9-Implement-foreign-currency-and-FX-boundaries/E26-Task-9.md",
+      "kind": "engineering slice",
+      "prerequisites": [
+        "E26-T1",
+        "E26-T2",
+        "E1-T3",
+        "E23-T3",
+        "E23-T5"
+      ],
+      "integrationPrerequisites": [
+        "E2-T1",
+        "E2-T2",
+        "E23-T2",
+        "E23-T4",
+        "E23-T6",
+        "E23-T7"
+      ],
+      "dependants": [
+        "E30-T1"
+      ],
+      "startDependants": [
+        "E30-T1"
+      ],
+      "related": [],
+      "status": "not-started"
+    },
+    {
+      "id": "E26-T10",
+      "title": "Implement independent ledger property oracle",
+      "path": "Plan/E26-Ledger-invariants-and-payment-integrity/E26-Task-10-Implement-independent-ledger-property-oracle/E26-Task-10.md",
+      "kind": "engineering slice",
+      "prerequisites": [
+        "E26-T1",
+        "E26-T3",
+        "E26-T5",
+        "E26-T6",
+        "E26-T8",
+        "E1-T3",
+        "E23-T3",
+        "E23-T5"
+      ],
+      "integrationPrerequisites": [
+        "E2-T1",
+        "E2-T2",
+        "E23-T2",
+        "E23-T4",
+        "E23-T6",
+        "E23-T7"
+      ],
+      "dependants": [
+        "E4-T3",
+        "E20-T3",
+        "E30-T1"
+      ],
+      "startDependants": [
+        "E30-T1"
+      ],
+      "related": [],
+      "status": "not-started"
+    },
+    {
+      "id": "E27-T1",
+      "title": "Implement consented read-only account adapter contract",
+      "path": "Plan/E27-External-account-connectivity-and-settlement/E27-Task-1-Implement-consented-read-only-account-adapter-contract/E27-Task-1.md",
+      "kind": "engineering slice",
+      "prerequisites": [
+        "E1-T3",
+        "E23-T3",
+        "E23-T5"
+      ],
+      "integrationPrerequisites": [
+        "E2-T3",
+        "E10-T1",
+        "E23-T2",
+        "E23-T4",
+        "E23-T6",
+        "E23-T7"
+      ],
+      "dependants": [
+        "E10-T3",
+        "E19-T3",
+        "E27-T2",
+        "E30-T1"
+      ],
+      "startDependants": [
+        "E27-T2",
+        "E30-T1"
+      ],
+      "related": [],
+      "status": "not-started"
+    },
+    {
+      "id": "E27-T2",
+      "title": "Implement duplicate and pending transaction reconciliation",
+      "path": "Plan/E27-External-account-connectivity-and-settlement/E27-Task-2-Implement-duplicate-and-pending-transaction-reconciliation/E27-Task-2.md",
+      "kind": "engineering slice",
+      "prerequisites": [
+        "E27-T1",
+        "E1-T3",
+        "E23-T3",
+        "E23-T5"
+      ],
+      "integrationPrerequisites": [
+        "E2-T3",
+        "E10-T1",
+        "E23-T2",
+        "E23-T4",
+        "E23-T6",
+        "E23-T7"
+      ],
+      "dependants": [
+        "E11-T3",
+        "E19-T3",
+        "E27-T6",
+        "E30-T1"
+      ],
+      "startDependants": [
+        "E27-T6",
+        "E30-T1"
+      ],
+      "related": [],
+      "status": "not-started"
+    },
+    {
+      "id": "E27-T3",
+      "title": "Implement statement parsing and currency normalization",
+      "path": "Plan/E27-External-account-connectivity-and-settlement/E27-Task-3-Implement-statement-parsing-and-currency-normalization/E27-Task-3.md",
+      "kind": "engineering slice",
+      "prerequisites": [
+        "E1-T3",
+        "E23-T3",
+        "E23-T5"
+      ],
+      "integrationPrerequisites": [
+        "E2-T3",
+        "E10-T1",
+        "E23-T2",
+        "E23-T4",
+        "E23-T6",
+        "E23-T7"
+      ],
+      "dependants": [
+        "E11-T3",
+        "E27-T6",
+        "E30-T1"
+      ],
+      "startDependants": [
+        "E27-T6",
+        "E30-T1"
+      ],
+      "related": [],
+      "status": "not-started"
+    },
+    {
+      "id": "E27-T4",
+      "title": "Implement rail submission outbox",
+      "path": "Plan/E27-External-account-connectivity-and-settlement/E27-Task-4-Implement-rail-submission-outbox/E27-Task-4.md",
+      "kind": "engineering slice",
+      "prerequisites": [
+        "E1-T3",
+        "E23-T3",
+        "E23-T5"
+      ],
+      "integrationPrerequisites": [
+        "E2-T3",
+        "E10-T1",
+        "E23-T2",
+        "E23-T4",
+        "E23-T6",
+        "E23-T7"
+      ],
+      "dependants": [
+        "E10-T3",
+        "E27-T6",
+        "E27-T8",
+        "E30-T1"
+      ],
+      "startDependants": [
+        "E27-T6",
+        "E27-T8",
+        "E30-T1"
+      ],
+      "related": [],
+      "status": "not-started"
+    },
+    {
+      "id": "E27-T5",
+      "title": "Implement inbound webhook verification and replay protection",
+      "path": "Plan/E27-External-account-connectivity-and-settlement/E27-Task-5-Implement-inbound-webhook-verification-and-replay-protection/E27-Task-5.md",
+      "kind": "engineering slice",
+      "prerequisites": [
+        "E1-T3",
+        "E23-T3",
+        "E23-T5"
+      ],
+      "integrationPrerequisites": [
+        "E2-T3",
+        "E10-T1",
+        "E23-T2",
+        "E23-T4",
+        "E23-T6",
+        "E23-T7"
+      ],
+      "dependants": [
+        "E10-T3",
+        "E27-T6",
+        "E30-T1"
+      ],
+      "startDependants": [
+        "E27-T6",
+        "E30-T1"
+      ],
+      "related": [],
+      "status": "not-started"
+    },
+    {
+      "id": "E27-T6",
+      "title": "Implement settlement matching and suspense workflow",
+      "path": "Plan/E27-External-account-connectivity-and-settlement/E27-Task-6-Implement-settlement-matching-and-suspense-workflow/E27-Task-6.md",
+      "kind": "engineering slice",
+      "prerequisites": [
+        "E27-T2",
+        "E27-T3",
+        "E27-T4",
+        "E27-T5",
+        "E1-T3",
+        "E23-T3",
+        "E23-T5"
+      ],
+      "integrationPrerequisites": [
+        "E2-T3",
+        "E10-T1",
+        "E23-T2",
+        "E23-T4",
+        "E23-T6",
+        "E23-T7"
+      ],
+      "dependants": [
+        "E11-T3",
+        "E27-T7",
+        "E27-T8",
+        "E30-T1"
+      ],
+      "startDependants": [
+        "E27-T7",
+        "E27-T8",
+        "E30-T1"
+      ],
+      "related": [],
+      "status": "not-started"
+    },
+    {
+      "id": "E27-T7",
+      "title": "Implement return and chargeback accounting",
+      "path": "Plan/E27-External-account-connectivity-and-settlement/E27-Task-7-Implement-return-and-chargeback-accounting/E27-Task-7.md",
+      "kind": "engineering slice",
+      "prerequisites": [
+        "E27-T6",
+        "E1-T3",
+        "E23-T3",
+        "E23-T5"
+      ],
+      "integrationPrerequisites": [
+        "E2-T3",
+        "E10-T1",
+        "E23-T2",
+        "E23-T4",
+        "E23-T6",
+        "E23-T7"
+      ],
+      "dependants": [
+        "E12-T3",
+        "E30-T1"
+      ],
+      "startDependants": [
+        "E30-T1"
+      ],
+      "related": [],
+      "status": "not-started"
+    },
+    {
+      "id": "E27-T8",
+      "title": "Implement external service outage recovery",
+      "path": "Plan/E27-External-account-connectivity-and-settlement/E27-Task-8-Implement-external-service-outage-recovery/E27-Task-8.md",
+      "kind": "engineering slice",
+      "prerequisites": [
+        "E27-T4",
+        "E27-T6",
+        "E1-T3",
+        "E23-T3",
+        "E23-T5"
+      ],
+      "integrationPrerequisites": [
+        "E2-T3",
+        "E10-T1",
+        "E23-T2",
+        "E23-T4",
+        "E23-T6",
+        "E23-T7"
+      ],
+      "dependants": [
+        "E10-T3",
+        "E30-T1"
+      ],
+      "startDependants": [
+        "E30-T1"
+      ],
+      "related": [],
+      "status": "not-started"
+    },
+    {
+      "id": "E28-T1",
+      "title": "Define safeguarding and custody boundary",
+      "path": "Plan/E28-Regulatory-controls-and-financial-operations-depth/E28-Task-1-Define-safeguarding-and-custody-boundary/E28-Task-1.md",
+      "kind": "engineering slice",
+      "prerequisites": [
+        "E1-T3",
+        "E23-T3",
+        "E23-T5"
+      ],
+      "integrationPrerequisites": [
+        "E1-T2",
+        "E23-T2",
+        "E23-T4",
+        "E23-T6",
+        "E23-T7"
+      ],
+      "dependants": [
+        "E28-T7",
+        "E30-T1"
+      ],
+      "startDependants": [
+        "E28-T7",
+        "E30-T1"
+      ],
+      "related": [],
+      "status": "not-started"
+    },
+    {
+      "id": "E28-T2",
+      "title": "Implement identity and verification case lifecycle",
+      "path": "Plan/E28-Regulatory-controls-and-financial-operations-depth/E28-Task-2-Implement-identity-and-verification-case-lifecycle/E28-Task-2.md",
+      "kind": "engineering slice",
+      "prerequisites": [
+        "E1-T3",
+        "E23-T3",
+        "E23-T5"
+      ],
+      "integrationPrerequisites": [
+        "E1-T2",
+        "E23-T2",
+        "E23-T4",
+        "E23-T6",
+        "E23-T7"
+      ],
+      "dependants": [
+        "E30-T1"
+      ],
+      "startDependants": [
+        "E30-T1"
+      ],
+      "related": [],
+      "status": "not-started"
+    },
+    {
+      "id": "E28-T3",
+      "title": "Implement deterministic transaction monitoring rules",
+      "path": "Plan/E28-Regulatory-controls-and-financial-operations-depth/E28-Task-3-Implement-deterministic-transaction-monitoring-rules/E28-Task-3.md",
+      "kind": "engineering slice",
+      "prerequisites": [
+        "E1-T3",
+        "E23-T3",
+        "E23-T5"
+      ],
+      "integrationPrerequisites": [
+        "E1-T2",
+        "E23-T2",
+        "E23-T4",
+        "E23-T6",
+        "E23-T7"
+      ],
+      "dependants": [
+        "E13-T3",
+        "E28-T8",
+        "E30-T1"
+      ],
+      "startDependants": [
+        "E28-T8",
+        "E30-T1"
+      ],
+      "related": [],
+      "status": "not-started"
+    },
+    {
+      "id": "E28-T4",
+      "title": "Implement dual control for high-impact adjustments",
+      "path": "Plan/E28-Regulatory-controls-and-financial-operations-depth/E28-Task-4-Implement-dual-control-for-high-impact-adjustments/E28-Task-4.md",
+      "kind": "engineering slice",
+      "prerequisites": [
+        "E1-T3",
+        "E23-T3",
+        "E23-T5"
+      ],
+      "integrationPrerequisites": [
+        "E1-T2",
+        "E23-T2",
+        "E23-T4",
+        "E23-T6",
+        "E23-T7"
+      ],
+      "dependants": [
+        "E17-T3",
+        "E28-T7",
+        "E28-T8",
+        "E30-T1"
+      ],
+      "startDependants": [
+        "E28-T7",
+        "E28-T8",
+        "E30-T1"
+      ],
+      "related": [],
+      "status": "not-started"
+    },
+    {
+      "id": "E28-T5",
+      "title": "Implement case evidence access and retention",
+      "path": "Plan/E28-Regulatory-controls-and-financial-operations-depth/E28-Task-5-Implement-case-evidence-access-and-retention/E28-Task-5.md",
+      "kind": "engineering slice",
+      "prerequisites": [
+        "E1-T3",
+        "E23-T3",
+        "E23-T5"
+      ],
+      "integrationPrerequisites": [
+        "E1-T2",
+        "E23-T2",
+        "E23-T4",
+        "E23-T6",
+        "E23-T7"
+      ],
+      "dependants": [
+        "E17-T3",
+        "E28-T7",
+        "E30-T1"
+      ],
+      "startDependants": [
+        "E28-T7",
+        "E30-T1"
+      ],
+      "related": [],
+      "status": "not-started"
+    },
+    {
+      "id": "E28-T6",
+      "title": "Implement complaints and resolution deadlines",
+      "path": "Plan/E28-Regulatory-controls-and-financial-operations-depth/E28-Task-6-Implement-complaints-and-resolution-deadlines/E28-Task-6.md",
+      "kind": "engineering slice",
+      "prerequisites": [
+        "E1-T3",
+        "E23-T3",
+        "E23-T5"
+      ],
+      "integrationPrerequisites": [
+        "E1-T2",
+        "E23-T2",
+        "E23-T4",
+        "E23-T6",
+        "E23-T7"
+      ],
+      "dependants": [
+        "E17-T3",
+        "E30-T1"
+      ],
+      "startDependants": [
+        "E30-T1"
+      ],
+      "related": [],
+      "status": "not-started"
+    },
+    {
+      "id": "E28-T7",
+      "title": "Implement regulatory reporting data lineage",
+      "path": "Plan/E28-Regulatory-controls-and-financial-operations-depth/E28-Task-7-Implement-regulatory-reporting-data-lineage/E28-Task-7.md",
+      "kind": "engineering slice",
+      "prerequisites": [
+        "E28-T1",
+        "E28-T4",
+        "E28-T5",
+        "E1-T3",
+        "E23-T3",
+        "E23-T5"
+      ],
+      "integrationPrerequisites": [
+        "E1-T2",
+        "E23-T2",
+        "E23-T4",
+        "E23-T6",
+        "E23-T7"
+      ],
+      "dependants": [
+        "E28-T8",
+        "E30-T1"
+      ],
+      "startDependants": [
+        "E28-T8",
+        "E30-T1"
+      ],
+      "related": [],
+      "status": "not-started"
+    },
+    {
+      "id": "E28-T8",
+      "title": "Implement financial incident and operational continuity",
+      "path": "Plan/E28-Regulatory-controls-and-financial-operations-depth/E28-Task-8-Implement-financial-incident-and-operational-continuity/E28-Task-8.md",
+      "kind": "engineering slice",
+      "prerequisites": [
+        "E28-T3",
+        "E28-T4",
+        "E28-T7",
+        "E1-T3",
+        "E23-T3",
+        "E23-T5"
+      ],
+      "integrationPrerequisites": [
+        "E1-T2",
+        "E23-T2",
+        "E23-T4",
+        "E23-T6",
+        "E23-T7"
+      ],
+      "dependants": [
+        "E21-T3",
+        "E30-T1"
+      ],
+      "startDependants": [
+        "E30-T1"
+      ],
+      "related": [],
+      "status": "not-started"
+    },
+    {
+      "id": "E29-T1",
+      "title": "Benchmark staged ledger capacity to billion entries",
+      "path": "Plan/E29-Financial-readiness-and-operations-qualification/E29-Task-1-Benchmark-staged-ledger-capacity-to-billion-entries/E29-Task-1.md",
+      "kind": "engineering slice",
+      "prerequisites": [
+        "E1-T3",
+        "E23-T3",
+        "E23-T5"
+      ],
+      "integrationPrerequisites": [
+        "E23-T2",
+        "E23-T4",
+        "E23-T6",
+        "E23-T7"
+      ],
+      "dependants": [
+        "E22-T3",
+        "E30-T1"
+      ],
+      "startDependants": [
+        "E30-T1"
+      ],
+      "related": [],
+      "status": "not-started"
+    },
+    {
+      "id": "E29-T2",
+      "title": "Verify forecast correctness against independent scenarios",
+      "path": "Plan/E29-Financial-readiness-and-operations-qualification/E29-Task-2-Verify-forecast-correctness-against-independent-scenarios/E29-Task-2.md",
+      "kind": "engineering slice",
+      "prerequisites": [
+        "E1-T3",
+        "E23-T3",
+        "E23-T5"
+      ],
+      "integrationPrerequisites": [
+        "E23-T2",
+        "E23-T4",
+        "E23-T6",
+        "E23-T7"
+      ],
+      "dependants": [
+        "E22-T3",
+        "E30-T1"
+      ],
+      "startDependants": [
+        "E30-T1"
+      ],
+      "related": [],
+      "status": "not-started"
+    },
+    {
+      "id": "E29-T3",
+      "title": "Exercise concurrent household and payment security",
+      "path": "Plan/E29-Financial-readiness-and-operations-qualification/E29-Task-3-Exercise-concurrent-household-and-payment-security/E29-Task-3.md",
+      "kind": "engineering slice",
+      "prerequisites": [
+        "E1-T3",
+        "E23-T3",
+        "E23-T5"
+      ],
+      "integrationPrerequisites": [
+        "E23-T2",
+        "E23-T4",
+        "E23-T6",
+        "E23-T7"
+      ],
+      "dependants": [
+        "E22-T3",
+        "E30-T1"
+      ],
+      "startDependants": [
+        "E30-T1"
+      ],
+      "related": [],
+      "status": "not-started"
+    },
+    {
+      "id": "E29-T4",
+      "title": "Rehearse backup restore and ledger reconciliation",
+      "path": "Plan/E29-Financial-readiness-and-operations-qualification/E29-Task-4-Rehearse-backup-restore-and-ledger-reconciliation/E29-Task-4.md",
+      "kind": "engineering slice",
+      "prerequisites": [
+        "E1-T3",
+        "E23-T3",
+        "E23-T5"
+      ],
+      "integrationPrerequisites": [
+        "E23-T2",
+        "E23-T4",
+        "E23-T6",
+        "E23-T7"
+      ],
+      "dependants": [
+        "E22-T3",
+        "E30-T1"
+      ],
+      "startDependants": [
+        "E30-T1"
+      ],
+      "related": [],
+      "status": "not-started"
+    },
+    {
+      "id": "E29-T5",
+      "title": "Define local operating and release topology",
+      "path": "Plan/E29-Financial-readiness-and-operations-qualification/E29-Task-5-Define-local-operating-and-release-topology/E29-Task-5.md",
+      "kind": "engineering slice",
+      "prerequisites": [
+        "E1-T3",
+        "E23-T3",
+        "E23-T5"
+      ],
+      "integrationPrerequisites": [
+        "E23-T2",
+        "E23-T4",
+        "E23-T6",
+        "E23-T7"
+      ],
+      "dependants": [
+        "E22-T3",
+        "E30-T1"
+      ],
+      "startDependants": [
+        "E30-T1"
+      ],
+      "related": [],
+      "status": "not-started"
+    },
+    {
+      "id": "E30-T1",
+      "title": "Qualify full synthetic household scenario",
+      "path": "Plan/E30-Production-readiness-and-external-gates/E30-Task-1-Qualify-full-synthetic-household-scenario/E30-Task-1.md",
+      "kind": "integration",
+      "prerequisites": [
+        "E1-T1",
+        "E1-T2",
+        "E1-T3",
+        "E2-T1",
+        "E2-T2",
+        "E2-T3",
+        "E2-T4",
+        "E3-T1",
+        "E3-T2",
+        "E3-T3",
+        "E3-T4",
+        "E4-T1",
+        "E4-T2",
+        "E4-T3",
+        "E4-T4",
+        "E4-T5",
+        "E5-T1",
+        "E5-T2",
+        "E5-T3",
+        "E5-T4",
+        "E6-T1",
+        "E6-T2",
+        "E6-T3",
+        "E6-T4",
+        "E6-T5",
+        "E7-T1",
+        "E7-T2",
+        "E7-T3",
+        "E7-T4",
+        "E8-T1",
+        "E8-T2",
+        "E8-T3",
+        "E8-T4",
+        "E9-T1",
+        "E9-T2",
+        "E9-T3",
+        "E9-T4",
+        "E9-T5",
+        "E10-T1",
+        "E10-T2",
+        "E10-T3",
+        "E10-T4",
+        "E11-T1",
+        "E11-T2",
+        "E11-T3",
+        "E11-T4",
+        "E12-T1",
+        "E12-T2",
+        "E12-T3",
+        "E12-T4",
+        "E13-T1",
+        "E13-T2",
+        "E13-T3",
+        "E13-T4",
+        "E14-T1",
+        "E14-T2",
+        "E14-T3",
+        "E14-T4",
+        "E15-T1",
+        "E15-T2",
+        "E15-T3",
+        "E15-T4",
+        "E16-T1",
+        "E16-T2",
+        "E16-T3",
+        "E16-T4",
+        "E17-T1",
+        "E17-T2",
+        "E17-T3",
+        "E17-T4",
+        "E18-T1",
+        "E18-T2",
+        "E18-T3",
+        "E18-T4",
+        "E19-T1",
+        "E19-T2",
+        "E19-T3",
+        "E19-T4",
+        "E20-T1",
+        "E20-T2",
+        "E20-T3",
+        "E20-T4",
+        "E21-T1",
+        "E21-T2",
+        "E21-T3",
+        "E21-T4",
+        "E22-T1",
+        "E22-T2",
+        "E22-T3",
+        "E22-T4",
+        "E23-T1",
+        "E23-T2",
+        "E23-T3",
+        "E23-T4",
+        "E23-T5",
+        "E23-T6",
+        "E23-T7",
+        "E23-T8",
+        "E24-T1",
+        "E24-T2",
+        "E24-T3",
+        "E24-T4",
+        "E24-T5",
+        "E24-T6",
+        "E24-T7",
+        "E24-T8",
+        "E24-T9",
+        "E24-T10",
+        "E25-T1",
+        "E25-T2",
+        "E25-T3",
+        "E25-T4",
+        "E25-T5",
+        "E25-T6",
+        "E26-T1",
+        "E26-T2",
+        "E26-T3",
+        "E26-T4",
+        "E26-T5",
+        "E26-T6",
+        "E26-T7",
+        "E26-T8",
+        "E26-T9",
+        "E26-T10",
+        "E27-T1",
+        "E27-T2",
+        "E27-T3",
+        "E27-T4",
+        "E27-T5",
+        "E27-T6",
+        "E27-T7",
+        "E27-T8",
+        "E28-T1",
+        "E28-T2",
+        "E28-T3",
+        "E28-T4",
+        "E28-T5",
+        "E28-T6",
+        "E28-T7",
+        "E28-T8",
+        "E29-T1",
+        "E29-T2",
+        "E29-T3",
+        "E29-T4",
+        "E29-T5"
+      ],
+      "integrationPrerequisites": [],
+      "dependants": [
+        "E30-T2"
+      ],
+      "startDependants": [
+        "E30-T2"
+      ],
+      "related": [],
+      "status": "not-started"
+    },
+    {
+      "id": "E30-T2",
+      "title": "Complete independent compliance and operational gate",
+      "path": "Plan/E30-Production-readiness-and-external-gates/E30-Task-2-Complete-independent-compliance-and-operational-gate/E30-Task-2.md",
+      "kind": "integration",
+      "prerequisites": [
+        "E30-T1"
+      ],
+      "integrationPrerequisites": [],
+      "dependants": [
+        "E30-T3"
+      ],
+      "startDependants": [
+        "E30-T3"
+      ],
+      "related": [],
+      "status": "not-started"
+    },
+    {
+      "id": "E30-T3",
+      "title": "Package local candidate and operations handbook",
+      "path": "Plan/E30-Production-readiness-and-external-gates/E30-Task-3-Package-local-candidate-and-operations-handbook/E30-Task-3.md",
+      "kind": "integration",
+      "prerequisites": [
+        "E30-T2"
+      ],
+      "integrationPrerequisites": [],
+      "dependants": [
+        "E31-T1"
+      ],
+      "startDependants": [
+        "E31-T1"
+      ],
+      "related": [],
+      "status": "not-started"
+    },
+    {
+      "id": "E31-T1",
+      "title": "Approve production architecture",
+      "path": "Plan/E31-Hosting-and-final-deployment/E31-Task-1-Approve-production-architecture/E31-Task-1.md",
+      "kind": "integration",
+      "prerequisites": [
+        "E30-T3"
+      ],
+      "integrationPrerequisites": [],
+      "dependants": [
+        "E31-T2"
+      ],
+      "startDependants": [
+        "E31-T2"
+      ],
+      "related": [],
+      "status": "not-started"
+    },
+    {
+      "id": "E31-T2",
+      "title": "Rehearse staging and launch rollback",
+      "path": "Plan/E31-Hosting-and-final-deployment/E31-Task-2-Rehearse-staging-and-launch-rollback/E31-Task-2.md",
+      "kind": "integration",
+      "prerequisites": [
+        "E31-T1"
+      ],
+      "integrationPrerequisites": [],
+      "dependants": [
+        "E31-T3"
+      ],
+      "startDependants": [
+        "E31-T3"
+      ],
+      "related": [],
+      "status": "not-started"
+    },
+    {
+      "id": "E31-T3",
+      "title": "Launch approved production scope",
+      "path": "Plan/E31-Hosting-and-final-deployment/E31-Task-3-Launch-approved-production-scope/E31-Task-3.md",
+      "kind": "integration",
+      "prerequisites": [
+        "E31-T2"
+      ],
+      "integrationPrerequisites": [],
+      "dependants": [],
+      "startDependants": [],
+      "related": [],
+      "status": "not-started"
+    }
+  ]
+}

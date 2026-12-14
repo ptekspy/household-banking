@@ -1,0 +1,70 @@
+# E21-T1 · Perform independent threat and privacy review
+
+[Plan](../../README.md) · [Tasks](../../Tasks.md) · [Contributor guide](../../Working-on-a-task.md) · [Architecture](../../Architecture.md) · [Decisions](../../Decisions.md) · [E21 · Security and operational resilience](../E21.md)
+
+**Phase:** Local implementation and qualification · **Ownership:** `security,tests/recovery` · **Kind:** integration
+
+- [ ] Complete and verified
+
+## Deliverable and implementation boundary
+
+Review auth, financial API abuse, insiders, secrets, supply chain and cross-tenant controls.
+
+This is an integration envelope for the original plan. Reuse detailed task implementations; do not independently rebuild their interfaces or duplicate modules. Deliver the remaining original scope and the joined behavior. Read the actual checkout first. The [architecture contract](../../Architecture.md) and [decision register](../../Decisions.md) are normative for this plan; a proposed module path is not a mandate to create redundant code.
+
+## Readiness to start
+
+- [E1-T3 · Establish reproducible synthetic workspace](../../E1-Product-scope-and-financial-trust/E1-Task-3-Establish-reproducible-synthetic-workspace/E1-Task-3.md) — Clean CPU VM runs ledger fixtures with native PostgreSQL.
+- [E23-T3 · Specify temporal commitment model](../../E23-Commitment-first-product-and-accounting-semantics/E23-Task-3-Specify-temporal-commitment-model/E23-Task-3.md) — Recurring rent and uncertain utility bill produce distinct future commitments.
+- [E23-T5 · Specify ledger versus forecast invariants](../../E23-Commitment-first-product-and-accounting-semantics/E23-Task-5-Specify-ledger-versus-forecast-invariants/E23-Task-5.md) — Scenario simulation changes predicted cash, not posted account balance.
+
+A verified contract or explicitly reviewed fixture is sufficient to start producer/consumer work where the implementation is not yet integrated. Record the fixture version and assumptions in your handoff. The start links above are hard prerequisites; integration links below must be real before completion.
+
+## Integration prerequisites
+
+- [E14-T3 · Implement retention and deletion policies](../../E14-Privacy-and-data-access/E14-Task-3-Implement-retention-and-deletion-policies/E14-Task-3.md) — Fixture retention action deletes eligible data while preserving ledger evidence.
+- [E15-T3 · Implement service roles and policy enforcement](../../E15-Authentication-and-authorization/E15-Task-3-Implement-service-roles-and-policy-enforcement/E15-Task-3.md) — Read-only operator cannot post or alter policy.
+- [E17-T3 · Implement customer support access controls](../../E17-Operations-and-finance-console/E17-Task-3-Implement-customer-support-access-controls/E17-Task-3.md) — Support investigates synthetic case without seeing unrelated accounts.
+- [E19-T3 · Implement consented external account adapter](../../E19-API-and-external-interoperability/E19-Task-3-Implement-consented-external-account-adapter/E19-Task-3.md) — Household imports synthetic external balance without mixing it into ledger funds.
+- [E20-T3 · Test time currency and rounding boundaries](../../E20-Financial-correctness-and-property-tests/E20-Task-3-Test-time-currency-and-rounding-boundaries/E20-Task-3.md) — Splits, statements and recurring bills match independent expectations.
+
+## Implementation and test procedure
+
+1. Identify the public interface or local module this task owns. Translate the deliverable into a typed contract, explicit state transitions or a bounded algorithm as appropriate. Write an independently specified fixture for the worked example before coding; preserve its inputs and expected result.
+2. Implement the stated behavior: Review auth, financial API abuse, insiders, secrets, supply chain and cross-tenant controls. Keep the public interface documented, error paths explicit, and code integrated into the actual product entry point or named test harness.
+3. Run the positive scenario below; inspect durable output, state or observed behavior rather than merely checking a successful return. Run the failure scenario independently, verify prohibited side effects did not occur, and add regression coverage at the owning boundary.
+4. Exercise the real integration prerequisites, run affected suites and compare the result to the reference journey. If this is a contract/proof task, publish the reviewed specification, fixtures, measured results and support limits; do not fabricate a production implementation.
+
+## Worked example / independent oracle
+
+**Input and expected result:** High/critical findings resolved with evidence.
+
+**Boundary input and expected result:** Unresolved material vulnerability blocks candidate.
+
+Capture exact fixture data, commands, revision and expected versus observed result. Where the contract is not yet settled, record the decision in the decision register and update contract fixtures before downstream implementation. Fixtures must not merely echo output generated by the system under test.
+
+## Acceptance criteria
+
+- [ ] High/critical findings resolved with evidence.
+- [ ] Unresolved material vulnerability blocks candidate.
+- [ ] Public contract, regression tests and error behavior are documented; actual integration prerequisites pass. Any unsupported capabilities remain visibly unsupported.
+- [ ] The relevant [release criteria](../../Release-criteria.md) and threat/safety constraints are met or explicitly identified as unverified. Do not check completion based only on a mocked or unexecuted test.
+
+## Related work and ownership
+
+- None.
+
+Coordinate with the owners above if scope overlaps. Detailed engineering slices own their features; integration envelopes own compatibility and end-to-end evidence. A related-work link is not a hard dependency.
+
+## Evidence and handoff
+
+- Revision / review: _pending_
+- Commands and fixture IDs: _pending_
+- Positive and negative observed results: _pending_
+- Integration evidence, unresolved limits, and changed contract versions: _pending_
+
+### Direct dependants (start or completion)
+
+- [E21-T2 · Implement backup and disaster recovery](../E21-Task-2-Implement-backup-and-disaster-recovery/E21-Task-2.md)
+- [E21-T4 · Implement financial access and audit retention controls](../E21-Task-4-Implement-financial-access-and-audit-retention-controls/E21-Task-4.md)
+- [E30-T1 · Qualify full synthetic household scenario](../../E30-Production-readiness-and-external-gates/E30-Task-1-Qualify-full-synthetic-household-scenario/E30-Task-1.md)

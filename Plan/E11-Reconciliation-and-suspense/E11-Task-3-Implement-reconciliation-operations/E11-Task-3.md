@@ -1,0 +1,74 @@
+# E11-T3 · Implement reconciliation operations
+
+[Plan](../../README.md) · [Tasks](../../Tasks.md) · [Contributor guide](../../Working-on-a-task.md) · [Architecture](../../Architecture.md) · [Decisions](../../Decisions.md) · [E11 · Reconciliation and suspense](../E11.md)
+
+**Phase:** Local implementation and qualification · **Ownership:** `packages/reconciliation` · **Kind:** integration
+
+- [ ] Complete and verified
+
+## Deliverable and implementation boundary
+
+Support authorized resolution, compensating postings, approval and discrepancy reports.
+
+This is an integration envelope for the original plan. Reuse detailed task implementations; do not independently rebuild their interfaces or duplicate modules. Deliver the remaining original scope and the joined behavior. Read the actual checkout first. The [architecture contract](../../Architecture.md) and [decision register](../../Decisions.md) are normative for this plan; a proposed module path is not a mandate to create redundant code.
+
+## Readiness to start
+
+- [E1-T3 · Establish reproducible synthetic workspace](../../E1-Product-scope-and-financial-trust/E1-Task-3-Establish-reproducible-synthetic-workspace/E1-Task-3.md) — Clean CPU VM runs ledger fixtures with native PostgreSQL.
+- [E23-T3 · Specify temporal commitment model](../../E23-Commitment-first-product-and-accounting-semantics/E23-Task-3-Specify-temporal-commitment-model/E23-Task-3.md) — Recurring rent and uncertain utility bill produce distinct future commitments.
+- [E23-T5 · Specify ledger versus forecast invariants](../../E23-Commitment-first-product-and-accounting-semantics/E23-Task-5-Specify-ledger-versus-forecast-invariants/E23-Task-5.md) — Scenario simulation changes predicted cash, not posted account balance.
+
+A verified contract or explicitly reviewed fixture is sufficient to start producer/consumer work where the implementation is not yet integrated. Record the fixture version and assumptions in your handoff. The start links above are hard prerequisites; integration links below must be real before completion.
+
+## Integration prerequisites
+
+- [E11-T2 · Implement matching and discrepancy detection](../E11-Task-2-Implement-matching-and-discrepancy-detection/E11-Task-2.md) — Expected payment and settlement reconcile with independent totals.
+- [E27-T2 · Implement duplicate and pending transaction reconciliation](../../E27-External-account-connectivity-and-settlement/E27-Task-2-Implement-duplicate-and-pending-transaction-reconciliation/E27-Task-2.md) — Pending card payment becomes posted once, with original lineage.
+- [E27-T3 · Implement statement parsing and currency normalization](../../E27-External-account-connectivity-and-settlement/E27-Task-3-Implement-statement-parsing-and-currency-normalization/E27-Task-3.md) — Known synthetic statement imports exact transactions and totals.
+- [E27-T6 · Implement settlement matching and suspense workflow](../../E27-External-account-connectivity-and-settlement/E27-Task-6-Implement-settlement-matching-and-suspense-workflow/E27-Task-6.md) — Settled transaction matches all four references.
+- [E11-T4 · Implement reconciliation exception ownership](../E11-Task-4-Implement-reconciliation-exception-ownership/E11-Task-4.md) — Unmatched statement entry tracked through review to valid correction.
+
+## Implementation and test procedure
+
+1. Identify the public interface or local module this task owns. Translate the deliverable into a typed contract, explicit state transitions or a bounded algorithm as appropriate. Write an independently specified fixture for the worked example before coding; preserve its inputs and expected result.
+2. Implement the stated behavior: Support authorized resolution, compensating postings, approval and discrepancy reports. Keep the public interface documented, error paths explicit, and code integrated into the actual product entry point or named test harness.
+3. Run the positive scenario below; inspect durable output, state or observed behavior rather than merely checking a successful return. Run the failure scenario independently, verify prohibited side effects did not occur, and add regression coverage at the owning boundary.
+4. Exercise the real integration prerequisites, run affected suites and compare the result to the reference journey. If this is a contract/proof task, publish the reviewed specification, fixtures, measured results and support limits; do not fabricate a production implementation.
+
+## Worked example / independent oracle
+
+**Input and expected result:** Operator resolves synthetic duplicate/return with audit trail.
+
+**Boundary input and expected result:** Unauthorized or unbalanced adjustment is refused.
+
+Capture exact fixture data, commands, revision and expected versus observed result. Where the contract is not yet settled, record the decision in the decision register and update contract fixtures before downstream implementation. Fixtures must not merely echo output generated by the system under test.
+
+## Acceptance criteria
+
+- [ ] Operator resolves synthetic duplicate/return with audit trail.
+- [ ] Unauthorized or unbalanced adjustment is refused.
+- [ ] Public contract, regression tests and error behavior are documented; actual integration prerequisites pass. Any unsupported capabilities remain visibly unsupported.
+- [ ] The relevant [release criteria](../../Release-criteria.md) and threat/safety constraints are met or explicitly identified as unverified. Do not check completion based only on a mocked or unexecuted test.
+
+## Related work and ownership
+
+- [E27-T2 · Implement duplicate and pending transaction reconciliation](../../E27-External-account-connectivity-and-settlement/E27-Task-2-Implement-duplicate-and-pending-transaction-reconciliation/E27-Task-2.md)
+- [E27-T3 · Implement statement parsing and currency normalization](../../E27-External-account-connectivity-and-settlement/E27-Task-3-Implement-statement-parsing-and-currency-normalization/E27-Task-3.md)
+- [E27-T6 · Implement settlement matching and suspense workflow](../../E27-External-account-connectivity-and-settlement/E27-Task-6-Implement-settlement-matching-and-suspense-workflow/E27-Task-6.md)
+
+Coordinate with the owners above if scope overlaps. Detailed engineering slices own their features; integration envelopes own compatibility and end-to-end evidence. A related-work link is not a hard dependency.
+
+## Evidence and handoff
+
+- Revision / review: _pending_
+- Commands and fixture IDs: _pending_
+- Positive and negative observed results: _pending_
+- Integration evidence, unresolved limits, and changed contract versions: _pending_
+
+### Direct dependants (start or completion)
+
+- [E12-T1 · Implement payment return flow](../../E12-Returns-disputes-and-complaints/E12-Task-1-Implement-payment-return-flow/E12-Task-1.md)
+- [E17-T1 · Implement reconciliation and risk dashboards](../../E17-Operations-and-finance-console/E17-Task-1-Implement-reconciliation-and-risk-dashboards/E17-Task-1.md)
+- [E20-T1 · Build independent ledger oracle](../../E20-Financial-correctness-and-property-tests/E20-Task-1-Build-independent-ledger-oracle/E20-Task-1.md)
+- [E22-T1 · Benchmark posting and balance queries](../../E22-Performance-and-capacity/E22-Task-1-Benchmark-posting-and-balance-queries/E22-Task-1.md)
+- [E30-T1 · Qualify full synthetic household scenario](../../E30-Production-readiness-and-external-gates/E30-Task-1-Qualify-full-synthetic-household-scenario/E30-Task-1.md)
